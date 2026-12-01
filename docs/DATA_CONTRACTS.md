@@ -77,16 +77,13 @@ Confidence must be normalised and documented for the selected algorithm. Do not 
 ## 3. Exercise definitions
 
 ```ts
-export interface TargetNoteEvent {
-  id: string;
-  stringNumber?: BassStringNumber;
-  fret?: number;
-  midiNote: number;
-  startMs: number;
-  durationMs: number;
-  label?: string;
-  technique?: "normal" | "slide" | "hammer-on" | "pull-off";
-}
+export type ExerciseEvidenceType =
+  | "knowledge-checked"
+  | "fretboard-selection"
+  | "learner-self-checked"
+  | "guided-completion"
+  | "tap-measured"
+  | "tuner-measured";
 
 export interface ExerciseDefinition {
   schemaVersion: 1;
@@ -95,39 +92,31 @@ export interface ExerciseDefinition {
   description: string;
   objective: string;
   difficulty: ExerciseDifficulty;
-  exerciseType:
-    | "open-string"
-    | "single-note"
-    | "coordination"
-    | "string-crossing"
-    | "note-identification"
-    | "rhythm"
-    | "root-fifth"
-    | "phrase"
-    | "song-section";
-  tempoBpm: number;
+  exerciseType: "open-string" | "single-note" | "coordination" | "string-crossing" | "note-identification" | "rhythm" | "root-fifth" | "phrase" | "song-section";
+  evidenceType: ExerciseEvidenceType;
+  tempoBpm?: number;
   countInBeats?: number;
-  targetEvents: TargetNoteEvent[];
-  criteria: ExerciseCriteria;
+  targetEvents?: TargetNoteEvent[];
+  criteria?: ExerciseCriteria;
   feedbackHints?: string[];
 }
+```
 
+Phase 1 exercise criteria must only describe evidence that the exercise can actually collect. Do not attach bass note-accuracy, pitch-confidence or bass-playing timing thresholds to Phase 1 physical exercises.
+
+## 4. Phase 2+ audio performance contracts
+
+The following contracts are reserved for the later audio practice engine. They must not be used to score Phase 1 exercises or infer that a learner played a note correctly.
+
+```ts
 export interface ExerciseCriteria {
   minimumNoteAccuracyPercent?: number;
   maximumMedianTimingErrorMs?: number;
   minimumQualifyingAttempts?: number;
   minimumPitchConfidence?: number;
 }
-```
 
-## 4. Performance events and attempts
-
-```ts
-export type PerformanceStatus =
-  | "correct"
-  | "incorrect"
-  | "missed"
-  | "uncertain";
+export type PerformanceStatus = "correct" | "incorrect" | "missed" | "uncertain";
 
 export interface PerformanceEvent {
   targetEventId: string;
@@ -149,19 +138,9 @@ export interface ExerciseAttemptMetrics {
   completed: boolean;
   durationMs: number;
 }
-
-export interface ExerciseAttempt {
-  id: string;
-  exerciseId: string;
-  startedAt: string;
-  completedAt: string;
-  events: PerformanceEvent[];
-  metrics: ExerciseAttemptMetrics;
-}
 ```
 
-Do not infer physical technique, muting or hand posture from these audio-only contracts.
-
+Do not infer physical technique, muting or hand posture from these audio-only contracts. Phase 1 may record tap timestamps for a tap exercise, but those are not bass-playing performance events.
 ## 5. Curriculum
 
 ```ts
