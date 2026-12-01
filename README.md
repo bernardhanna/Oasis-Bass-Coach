@@ -4,16 +4,16 @@ A structured, AI-assisted bass-learning application designed to take a complete 
 
 ## Phase 1 goal
 
-Teach a complete beginner to tune a four-string bass, learn foundational technique and rhythm, practise with measured feedback, and play a complete beginner-adapted arrangement of **Live Forever**.
+Teach a complete beginner to tune a four-string bass, learn foundational technique and rhythm, practise with visual and metronome guidance, and work towards a complete beginner-adapted arrangement of **Live Forever**.
 
-The initial programme is a 30-day intensive curriculum. Progression is mastery-based: the calendar is a target, not a substitute for demonstrated ability.
+The curriculum is an intensive, mastery-based learning pathway. It has no fixed 30-day deadline or calendar-based unlocks. Learners progress when they demonstrate the required skills, and can spend as long as needed on difficult concepts.
 
 ## Product boundaries
 
 - **Oasis Bass Coach:** curriculum, lessons, exercises, progression, AI tutor and progress tracking.
 - **OpenOasis Bass (future practice engine):** reusable audio detection, fretboard, practice scoring and eventually advanced tab-following capabilities.
 
-Phase 1 focuses on the foundations and first song. Advanced PickHero-style scrolling tablature, automated transcription and other advanced features are deliberately deferred.
+Phase 1 includes a standalone tuner but defers general real-time note recognition, audio-based exercise scoring, PickHero-style scrolling tablature and automated transcription.
 
 ## Development workflow
 
@@ -27,7 +27,7 @@ All agents must follow [AGENT_RULES.md](AGENT_RULES.md). In particular:
 ## Initial technical direction
 
 - React, TypeScript, Vite and Tailwind.
-- Web Audio API and AudioWorklet for local audio processing.
+- Web Audio API and AudioWorklet for local tuner processing.
 - IndexedDB for local progress.
 - Backend-mediated AI integrations.
 - Open Notebook as an optional knowledge backend, not a runtime dependency for core learning.
