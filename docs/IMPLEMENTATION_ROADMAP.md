@@ -18,15 +18,15 @@ This roadmap is the delivery order for the master specification. Every slice is 
 |---|---|---|---|
 | 00 | Repository and app foundation | None | App boots, test/build/lint pipeline works |
 | 01 | Application shell | 00 | Navigation, responsive shell, route smoke tests |
-| 02 | Audio input and diagnostics | 00–01 | User can select interface input and see live signal |
-| 03 | Pitch detection proof | 02 | Real bass pitch estimates, especially E1, validated |
-| 04 | Bass tuner | 03 | Usable E-A-D-G chromatic tuner |
+| 02 | Tuner audio input and diagnostics | 00–01 | User can select interface input, grant permission and see live signal |
+| 03 | Tuner pitch-estimation proof | 02 | Reliable open-string frequency estimates, especially E1, validated with a real bass |
+| 04 | Built-in chromatic tuner | 03 | Usable E-A-D-G tuner with cents deviation and clear in-tune state |
 | 05 | Fretboard model and visualisation | 00 | Correct note mapping and interactive visual |
 | 06 | Curriculum and progress model | 00 | Data-driven programme and persisted progression |
 | 07 | Lesson experience | 01, 06 | Lessons render and completion persists |
-| 08 | Exercise engine v1 | 03, 05, 06 | Simple note/rhythm exercises work |
-| 09 | Metronome and rhythm feedback | 08 | Tempo and timing practice works |
-| 10 | Assessment and session reports | 08–09 | Transparent measured metrics and attempt history |
+| 08 | Exercise engine v1 | 05–06 | Visual/fretboard-led note and rhythm exercises work without audio recognition |
+| 09 | Metronome and rhythm feedback | 08 | Tempo and metronome practice works |
+| 10 | Learning assessment and session reports | 08–09 | Quiz, completion and metronome outcomes are transparently reported |
 | 11 | AI tutor foundation | 06, 10 | Contextual tutor uses actual learner state and metrics |
 | 12 | Open Notebook adapter | 11 | Optional source-grounded knowledge integration |
 | 13 | Live Forever song module | 08–10 | Section practice and complete beginner arrangement |
@@ -47,13 +47,13 @@ After the foundation and contracts are stable, parallelise independent content a
 ### Gate A — Application foundation
 Must boot locally, run automated tests, lint, typecheck and build. A browser smoke test must open the app and navigate its initial route.
 
-### Gate B — Real audio feasibility
-Must enumerate/select the audio interface, receive real bass input and estimate E1/A1/D2/G2. Record sample rate, browser, device, latency, confidence and observed errors. Synthetic test tones are supplemental only.
+### Gate B — Tuner audio feasibility
+Must enumerate/select the audio interface, receive real bass input and estimate the four open-string fundamentals E1/A1/D2/G2 accurately enough for tuning. Record sample rate, browser, device, confidence and observed errors. Synthetic test tones are supplemental only.
 
-Do not proceed to rely on pitch detection for scoring until this gate passes or its limitations are explicitly accepted.
+This gate validates the tuner only. It does not authorise audio-based exercise scoring.
 
 ### Gate C — Curriculum and exercise integration
-A learner can open a lesson, launch an exercise, perform it, see measured feedback and retain the result after refresh.
+A learner can open a lesson, launch a visual/metronome-led exercise, complete it, see measured learning feedback and retain the result after refresh.
 
 ### Gate D — First-song learning
 A learner can practise each section, join sections and perform the complete permitted beginner arrangement with a final report.
@@ -63,7 +63,7 @@ Run the full automated suite, production build, Mac browser smoke test, iPad vie
 
 ## Phase 1 does not include
 
-PickHero, scrolling tab follow, automatic transcription, source separation, Guitar Pro parsing, advanced wait mode, or a full commercial song catalogue. These belong to later phases and must not delay the first song.
+General audio note recognition and performance scoring, PickHero-style scrolling tab follow, automatic transcription, source separation, Guitar Pro parsing, advanced wait mode, or a full commercial song catalogue. These belong to later phases and must not delay the first song.
 
 ## Commit strategy
 
