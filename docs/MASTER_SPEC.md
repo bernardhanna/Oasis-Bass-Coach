@@ -5,7 +5,7 @@
 **Product:** Oasis Bass Coach  
 **Practice engine:** OpenOasis Bass (internal module name; reusable engine)  
 **Target learner:** Complete beginner  
-**Target programme:** 30-day intensive, mastery-gated  
+**Target programme:** Intensive, mastery-based learning pathway  
 **First song target:** Live Forever — beginner-adapted arrangement  
 **Primary development platform:** Mac  
 **Practice target:** Mac browser first; iPad Safari compatibility designed in from the start
@@ -30,14 +30,14 @@ A learner can:
 8. Play the complete arrangement from beginning to end at a suitable practice tempo.
 9. Review an evidence-based performance report and know what to practise next.
 
-Thirty days is the target schedule, not a guarantee of mastery. Progression is based on demonstrated skill, not calendar completion.
+There is no fixed 30-day deadline or day-by-day schedule. The programme is intensive by recommended practice workload, but progression is based entirely on demonstrated skill.
 
 ## 2. Product boundaries and deferred scope
 
 ### Included in Phase 1
 
 - Responsive learning application.
-- Data-driven 30-day curriculum.
+- Data-driven, mastery-based curriculum organised into skill modules.
 - Beginner lessons and exercises.
 - Built-in chromatic bass tuner, including the minimum audio input and pitch-estimation capability required for tuning.
 - Tuner input selection, signal-level feedback and diagnostics.
@@ -108,28 +108,32 @@ Training style:
 
 Do not overwhelm the learner with music theory before it is needed. Introduce concepts in the context of practical exercises.
 
-## 5. Thirty-day curriculum
+## 5. Mastery-based curriculum
 
-The curriculum is data-driven and editable. Initial structure:
+The curriculum is data-driven and editable. It is organised into skill modules rather than days or weeks. The suggested sequence below establishes dependencies, not deadlines:
 
-| Stage | Days | Focus | Gate |
-|---|---:|---|---|
-| 1 | 1–5 | Instrument, strings, tuning, posture, clean notes, alternating fingers | Tune and produce clean open/fretted notes |
-| 2 | 6–10 | Two-hand coordination, string crossing, finger independence, muting | Play simple sequences across strings with control |
-| 3 | 11–15 | Pulse, 4/4, quarter/eighth notes, rests, metronome | Maintain a steady pulse through simple patterns |
-| 4 | 16–20 | Fretboard notes, semitones, roots, fifths, octaves | Find basic notes and play simple root/fifth patterns |
-| 5 | 21–25 | Longer phrases, transitions, slides and introductory articulations | Play a short phrase consistently |
-| 6 | 26–30 | Live Forever beginner arrangement, sections, transitions and full run-through | Complete the whole beginner arrangement with configured accuracy/timing criteria |
+| Module | Focus | Progression gate |
+|---|---|---|
+| 1. Instrument foundations | Bass parts, strings, tuning, posture, clean open notes and basic fretting | Identify strings, tune the instrument and produce clean open/fretted notes |
+| 2. Playing technique | Alternating fingers, two-hand coordination, string crossing and muting | Play simple sequences across strings with control and minimal unwanted noise |
+| 3. Rhythm and timing | Pulse, 4/4, quarter/eighth notes, rests and metronome | Maintain a steady pulse through simple patterns |
+| 4. Fretboard and musical foundations | Note names, semitones, roots, fifths and octaves | Find basic notes and play simple root/fifth patterns |
+| 5. Phrases and musical movement | Longer phrases, transitions, slides and introductory articulations | Play a short phrase consistently and connect its component parts |
+| 6. Live Forever pathway | Beginner arrangement, sections, transitions and full run-through | Complete the whole beginner arrangement using the defined Phase 1 completion criteria |
+
+Modules may overlap where useful. Introduce Live Forever in small, appropriate ways as soon as the learner has the prerequisites; do not hold all song material until the final module.
 
 The curriculum engine must support:
-- Lessons and exercises being repeated.
-- Learner progress differing from the suggested day.
-- Skipping or revisiting content where appropriate.
-- Configurable gate thresholds.
-- More than one attempt for mastery.
+- Skill modules and lessons organised by prerequisites, not calendar days.
+- Learners spending as much time as needed on each skill.
+- Lessons and exercises being repeated without penalty.
+- Optional enrichment or review when a learner is ready.
+- Revisiting earlier skills when later work exposes a weakness.
+- Configurable mastery criteria and more than one qualifying attempt.
 - Clear explanations of why a gate has or has not been passed.
+- Suggested practice sessions and workload targets without deadlines or forced daily completion.
 
-A gate should normally require at least two qualifying attempts, not one lucky result.
+A gate should normally require at least two qualifying attempts, not one lucky result. The application must never label a learner late, behind schedule or incomplete because of elapsed calendar time.
 
 ## 6. Daily session template
 
@@ -326,7 +330,7 @@ SurfSense is not part of the Phase 1 implementation. It may be reconsidered only
 
 Initial screens:
 1. Dashboard.
-2. Curriculum / day plan.
+2. Curriculum / skill pathway.
 3. Lesson.
 4. Exercise.
 5. Tuner.
