@@ -2,7 +2,8 @@
 
 **Status:** Proposed curriculum baseline  
 **Parent:** [Master Specification](./MASTER_SPEC.md)  
-**Learning experience:** [Learning Experience Specification](./LEARNING_EXPERIENCE.md)
+**Learning experience:** [Learning Experience Specification](./LEARNING_EXPERIENCE.md)  
+**Detailed lesson catalogue:** [Lesson Catalogue](./LESSON_CATALOG.md)
 
 ## 1. Curriculum philosophy
 
