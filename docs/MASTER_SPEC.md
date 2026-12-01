@@ -110,6 +110,8 @@ Do not overwhelm the learner with music theory before it is needed. Introduce co
 
 ## 5. Mastery-based curriculum
 
+The detailed skill pathway, module outcomes, practice activities and acceptance criteria are maintained in [CURRICULUM.md](./CURRICULUM.md). That document is the content-design reference; this master specification defines the product-level constraints.
+
 The curriculum is data-driven and editable. It is organised into skill modules rather than days or weeks. The suggested sequence below establishes dependencies, not deadlines:
 
 | Module | Focus | Progression gate |
