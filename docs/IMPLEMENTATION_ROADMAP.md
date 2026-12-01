@@ -14,6 +14,8 @@ This roadmap is the delivery order for the master specification. Every slice is 
 
 ## Phase 1 slice order
 
+The curriculum and learner journey are mastery-based, not day-based. Do not implement a 30-day countdown, daily unlock schedule or overdue status. Skill modules advance when their prerequisites and mastery gates are satisfied.
+
 | ID | Slice | Depends on | Exit result |
 |---|---|---|---|
 | 00 | Repository and app foundation | None | App boots, test/build/lint pipeline works |
