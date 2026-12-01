@@ -19,7 +19,7 @@ The default lesson sequence is Teach → Understand → Practise → Apply → R
 ## 2. Lesson design
 
 Every lesson definition should include:
-- Title and stage/day.
+- Title, skill module and prerequisite lesson/skill IDs.
 - Prerequisite skills.
 - One primary learning objective.
 - Estimated duration.
@@ -70,17 +70,17 @@ Keep each teaching segment short. Introduce one new core idea at a time. Avoid u
 - Offer a self-check checklist for technique that cannot be measured by the app.
 - In Phase 1, use visual targets and metronome guidance; do not claim to hear or grade the bass performance.
 
-## 4. Daily learner journey
+## 4. Learner journey and practice planning
 
 The dashboard should show:
-- Current suggested day and stage.
-- Next recommended lesson.
-- Progress through the 30-day programme.
-- Recently practised skills.
+- Current skill module and mastery status.
+- Next recommended lesson or exercise.
+- Progress by skill area and through the overall learning pathway.
+- Recently practised skills and skills due for review.
 - A simple reminder of the current focus.
 - Quick access to tuner and resume practice.
 
-A suggested daily session is approximately 45–60 minutes:
+There is no fixed day number, countdown or completion deadline. A suggested intensive practice session is approximately 45–60 minutes:
 1. Warm-up — about 5 minutes.
 2. Technique lesson and practice — about 10 minutes.
 3. Fretboard concept — about 5–10 minutes.
@@ -88,13 +88,16 @@ A suggested daily session is approximately 45–60 minutes:
 5. Main phrase or song application — about 15–20 minutes.
 6. Review — about 5 minutes.
 
-The learner may pause and resume. Do not penalise missed days or force calendar progression.
+The learner may pause and resume at any point. Do not penalise missed days, show overdue states or force calendar progression. The learner may complete multiple modules in one session or spend many sessions on one skill.
 
 ## 5. Progression and mastery
+
+The curriculum is a pathway, not a 30-day challenge. Suggested practice durations are guidance only; no learner is expected to complete a module within a day or week.
 
 Progress should be skill-based, not simply time-based.
 
 Track:
+- Skill/module status and prerequisite completion.
 - Lesson viewed/completed.
 - Knowledge-check outcomes.
 - Exercise completion.
@@ -104,11 +107,12 @@ Track:
 - Gate status and reasons.
 
 A progression gate:
-- Lists its prerequisite lesson/exercise IDs.
+- Lists its prerequisite skill, lesson and exercise IDs.
 - States the pass criteria before the attempt.
 - Requires repeatable success (normally at least two qualifying attempts).
 - Explains which skill needs more work when not passed.
 - Allows review and retry without penalty.
+- Is independent of elapsed time, session count or calendar date.
 
 Do not use a single opaque "bass skill" score. Show progress by skill area: instrument familiarity, fretboard, technique knowledge, rhythm and song readiness.
 
@@ -169,13 +173,14 @@ Phase 1 completion means the learner has completed the guided full-arrangement p
 ## 9. Acceptance tests
 
 1. A new learner can understand what to do next from the dashboard.
-2. A lesson explains a single concept and includes an active learning task.
-3. A learner can retry a quiz and see an explanation.
-4. A fretboard task displays the correct string/fret/note relationship.
-5. A rhythm task provides a count-in and visible beat/metronome guidance.
-6. A learner can pause and resume a lesson.
-7. Progress survives a page refresh.
-8. A failed gate explains what to revisit and does not block access to practice.
-9. The AI coach can explain a lesson using current context without claiming unobserved playing data.
-10. A learner can work through all sections of the beginner Live Forever arrangement and complete a guided full run-through.
-11. The application remains useful when the AI provider is unavailable.
+2. The curriculum has no fixed day sequence, countdown or overdue state.
+3. A lesson explains a single concept and includes an active learning task.
+4. A learner can retry a quiz and see an explanation.
+5. A fretboard task displays the correct string/fret/note relationship.
+6. A rhythm task provides a count-in and visible beat/metronome guidance.
+7. A learner can pause and resume a lesson.
+8. Progress survives a page refresh.
+9. A failed gate explains what to revisit and does not block access to practice.
+10. The AI coach can explain a lesson using current context without claiming unobserved playing data.
+11. A learner can work through all sections of the beginner Live Forever arrangement and complete a guided full run-through.
+12. The application remains useful when the AI provider is unavailable.
