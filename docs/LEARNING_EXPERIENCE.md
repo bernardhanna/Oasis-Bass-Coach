@@ -2,7 +2,8 @@
 
 **Status:** Proposed  
 **Applies to:** Phase 1 learner experience  
-**Parent:** [Master Specification](./MASTER_SPEC.md)
+**Parent:** [Master Specification](./MASTER_SPEC.md)  
+**Curriculum:** [Mastery-Based Curriculum](./CURRICULUM.md)
 
 ## 1. Learning model
 
