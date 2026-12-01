@@ -12,7 +12,7 @@
 
 ## 1. Product outcome
 
-Build a practical bass-learning application that takes a complete beginner from instrument setup through foundational technique, fretboard awareness and rhythm, then teaches them to play a complete beginner-adapted arrangement of their first Oasis song.
+Build a practical bass-learning application that takes a complete beginner from instrument setup through foundational technique, fretboard awareness and rhythm, then guides them through a complete beginner-adapted arrangement of their first Oasis song.
 
 The product must teach skills, not merely display notes. It must provide structured instruction, deliberate practice, measured feedback and clear progression criteria.
 
@@ -23,12 +23,14 @@ A learner can:
 1. Connect a four-string bass through a supported USB audio interface.
 2. Tune standard E-A-D-G tuning using the built-in tuner.
 3. Identify the four strings and basic fretboard positions.
-4. Demonstrate basic fretting-hand and plucking-hand technique.
-5. Play simple note sequences and rhythms with a metronome.
-6. Complete foundational exercises with measured feedback.
+4. Learn and practise basic fretting-hand and plucking-hand technique using clear demonstrations and self-checks.
+5. Work through simple note sequences and rhythms with visual and metronome guidance.
+6. Complete foundational exercises with feedback based only on evidence the app actually measures.
 7. Learn a complete beginner-adapted Live Forever bass arrangement, supplied in a permitted format.
-8. Play the complete arrangement from beginning to end at a suitable practice tempo.
-9. Review an evidence-based performance report and know what to practise next.
+8. Follow a guided full-arrangement practice sequence at a suitable learner-selected tempo.
+9. Review an evidence-based learning report that clearly separates verified knowledge, tuner results, self-checked practice and guided completion.
+
+Phase 1 does not use general audio note recognition to grade bass playing. It must not claim to verify physical technique, note accuracy or bass performance timing.
 
 There is no fixed 30-day deadline or day-by-day schedule. The programme is intensive by recommended practice workload, but progression is based entirely on demonstrated skill.
 
@@ -110,7 +112,7 @@ Do not overwhelm the learner with music theory before it is needed. Introduce co
 
 ## 5. Mastery-based curriculum
 
-The detailed skill pathway, module outcomes, practice activities and acceptance criteria are maintained in [CURRICULUM.md](./CURRICULUM.md). Exact Phase 1 gates are defined in [PROGRESSION_GATES.md](./PROGRESSION_GATES.md). The [visual learning specification](./VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](./EXERCISE_ENGINE_SPEC.md), and [AI tutor behaviour specification](./AI_TUTOR_SPEC.md) define how lessons are presented, assessed and coached. That document is the content-design reference; this master specification defines the product-level constraints.
+The detailed skill pathway, module outcomes, practice activities and acceptance criteria are maintained in [CURRICULUM.md](./CURRICULUM.md). Teaching content must follow the [Bass Teaching Quality Standard](./BASS_TEACHING_QUALITY_STANDARD.md). Exact Phase 1 gates are defined in [PROGRESSION_GATES.md](./PROGRESSION_GATES.md). The [visual learning specification](./VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](./EXERCISE_ENGINE_SPEC.md), and [AI tutor behaviour specification](./AI_TUTOR_SPEC.md) define how lessons are presented, assessed and coached. That document is the content-design reference; this master specification defines the product-level constraints.
 
 The curriculum is data-driven and editable. It is organised into skill modules rather than days or weeks. The suggested sequence below establishes dependencies, not deadlines:
 
