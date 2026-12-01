@@ -38,7 +38,7 @@ Lessons and activities:
 - First fretted notes.
 - Clean-note self-check.
 
-**Mastery gate:** Learner can identify the four strings, tune each open string using the tuner, and demonstrate the instructed process for producing clean open and fretted notes. Physical technique is self-checked in Phase 1; the app must not claim to observe it.
+**Mastery gate:** App-verified instrument/string knowledge and tuner checks are recorded separately from physical practice. Learner completes the open-string and first-fretted-note self-checks. Physical technique is labelled learner self-checked, not objectively mastered.
 
 ### Module B — Plucking and fretting coordination
 
@@ -58,7 +58,7 @@ Lessons and activities:
 - Simple ascending and descending patterns.
 - Muting demonstrations and self-checks.
 
-**Mastery gate:** Learner completes the prescribed coordination and string-crossing practice at a controlled tempo and passes the related knowledge checks. Muting and hand technique remain self-assessed until a suitable assessment capability exists.
+**Mastery gate:** Learner passes app-measured sequence/knowledge checks and completes physical coordination and muting self-checks. The module may be pathway-complete, but physical technique remains learner self-checked, not app-verified.
 
 ### Module C — Pulse, rhythm and timing
 
@@ -80,7 +80,7 @@ Lessons and activities:
 - Rests and note duration.
 - Combining rhythms.
 
-**Mastery gate:** Learner completes multiple metronome/tap tasks at the target tempo and correctly identifies the rhythmic patterns. Phase 1 reports only measured tap/task results, not bass-playing timing accuracy.
+**Mastery gate:** Learner identifies core rhythmic patterns and completes configured metronome tap tasks. Tap timing is reported only as tap timing, not bass-playing timing. Tap thresholds remain provisional until latency is tested on supported devices.
 
 ### Module D — Fretboard and musical foundations
 
