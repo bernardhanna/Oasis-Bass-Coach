@@ -533,7 +533,7 @@ Exercises:
 
 Common mistakes:
 - Treating octave as “eight frets” in every situation.
-- Ignoring the different tuning interval between G and D? (Clarify with correct semitone/fret geometry in the visual.)
+- Assuming octave shapes are identical without checking which string pair is being used.
 - Mixing up string order.
 
 Mastery evidence:
