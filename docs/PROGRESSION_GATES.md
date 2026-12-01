@@ -194,7 +194,7 @@ Do not store physical technique self-checks as measured mastered skills. Present
 
 ## 6. Release blockers
 
-1. Bass educator/player review of physical instruction, especially plucking, fretting, muting and octave examples.
+1. Apply and audit lesson content against the [Bass Teaching Quality Standard](./BASS_TEACHING_QUALITY_STANDARD.md). Document unresolved technical uncertainty and use conservative wording rather than guessing. External bass-player feedback is welcome when available, but is not a release blocker.
 2. Real bass/interface tuner validation, including low E1 and noisy-room cases.
 3. Tap timing calibration and threshold pilot on Mac and iPad; otherwise disable tap-based blocking.
 4. Confirm provenance and permission for the exact beginner arrangement before adding song notes.
