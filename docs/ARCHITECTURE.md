@@ -45,12 +45,12 @@ A single-app structure is acceptable initially if a monorepo adds unnecessary to
 ### Browser application
 Owns:
 - UI and navigation.
-- Audio device selection and permission flow.
-- AudioWorklet processing.
+- Tuner-only audio device selection and permission flow.
+- Tuner signal processing and fundamental-frequency estimation.
 - Tuner display.
 - Fretboard display.
-- Exercise playback and metronome.
-- Deterministic target comparison.
+- Visual exercise playback and metronome.
+- Quiz and learning progress.
 - Local persistence.
 - AI tutor UI.
 
@@ -66,27 +66,25 @@ Do not proxy raw audio to an LLM. No raw audio upload is required for Phase 1.
 ### Open Notebook
 External, optional knowledge backend. The application communicates through a small adapter. It is not the source of truth for curriculum state or performance data.
 
-## 4. Audio pipeline
+## 4. Phase 1 tuner audio pipeline
 
 ```text
 Bass
   -> instrument cable
   -> USB audio interface
   -> browser media input
-  -> AudioWorklet / processing buffer
-  -> signal conditioning
+  -> tuner signal conditioning
   -> monophonic fundamental estimator
-  -> confidence + frequency + onset
-  -> note conversion
-  -> tuner OR exercise comparator
-  -> UI + session event store
+  -> confidence + frequency
+  -> note conversion and cents deviation
+  -> tuner UI
 ```
 
-Keep audio capture and DSP behind an interface so algorithms can be replaced without rewriting the UI.
+Keep tuner capture and DSP behind an interface so algorithms can be replaced without rewriting the UI. Phase 1 does not route tuner observations into exercise scoring.
 
 Audio processing should avoid main-thread blocking. Validate browser support and provide a graceful fallback if AudioWorklet is unavailable.
 
-## 5. Pitch estimation and limitations
+## 5. Tuner pitch estimation and limitations
 
 Bass is monophonic in the initial exercises: the learner plays one note at a time. This simplifies estimation but does not remove low-frequency challenges.
 
@@ -98,24 +96,22 @@ The algorithm must:
 - Be tested with E1 (~41.2 Hz).
 - Separate pitch estimation from onset detection.
 
-A detected MIDI pitch does not uniquely identify string/fret position. When a pitch can be played in multiple positions, the exercise target supplies the intended position; audio can validate pitch but cannot always prove which physical position was used.
+The Phase 1 tuner estimates frequency for tuning an open string; it does not identify the physical string or fret with certainty. The learner selects the string they are tuning. A detected MIDI pitch does not uniquely identify string/fret position.
 
-## 6. Exercise and scoring flow
+## 6. Phase 1 exercise and learning flow
 
 ```text
 Curriculum lesson
   -> exercise definition
-  -> exercise runner
-  -> target note/time
-  -> detected audio events
-  -> deterministic comparator
-  -> attempt metrics
+  -> visual/fretboard or metronome exercise runner
+  -> learner response / exercise completion
+  -> deterministic quiz or task result
   -> local persistence
-  -> report
+  -> learning report
   -> optional AI explanation/recommendation
 ```
 
-The exercise runner must continue to function with mocked input for automated UI tests, but real hardware tests remain mandatory for audio acceptance.
+No played-note audio events are required for Phase 1 exercises. The tuner is an independent utility.
 
 ## 7. Persistence
 
@@ -148,9 +144,9 @@ Song arrangement data is content, not application code. Keep the song schema gen
 
 - Unit: fretboard mapping, tuning math, note conversion, scoring, curriculum gates.
 - Component: tuner, fretboard, lesson, exercise and report UI.
-- Integration: audio input selection, event pipeline, IndexedDB persistence, tutor context.
+- Integration: tuner audio input and frequency pipeline, IndexedDB persistence, tutor context.
 - Browser smoke: learner journeys.
-- Hardware: actual interface and bass strings.
+- Hardware: actual interface and bass strings for tuner validation only in Phase 1.
 - Responsive: Mac viewport and iPad-sized viewport.
 
-Use test doubles for deterministic UI tests, but never use them to claim real audio hardware verification.
+Use test doubles for deterministic UI tests, but never use them to claim real audio hardware verification. Full exercise note recognition and audio scoring are deferred to Phase 2.
