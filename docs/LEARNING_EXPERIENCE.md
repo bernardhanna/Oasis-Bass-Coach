@@ -1,0 +1,181 @@
+# Learning Experience Specification — Oasis Bass Coach Phase 1
+
+**Status:** Proposed  
+**Applies to:** Phase 1 learner experience  
+**Parent:** [Master Specification](./MASTER_SPEC.md)
+
+## 1. Learning model
+
+The application combines five modes. A learner should move between them naturally within a lesson rather than being left with a list of unrelated exercises.
+
+1. **Teach:** concise explanation of one concept, why it matters and what to do physically.
+2. **Understand:** interactive question, note-identification task or fretboard activity.
+3. **Practise:** guided repetition with a clear target, tempo and success condition.
+4. **Apply:** use the skill in a musical phrase or the current song section.
+5. **Review:** summarise what was completed, what was difficult and what to practise next.
+
+The default lesson sequence is Teach → Understand → Practise → Apply → Review. A lesson may omit a mode when it is not pedagogically useful, but should not consist only of passive reading.
+
+## 2. Lesson design
+
+Every lesson definition should include:
+- Title and stage/day.
+- Prerequisite skills.
+- One primary learning objective.
+- Estimated duration.
+- Plain-language explanation.
+- Key terms with beginner-friendly definitions.
+- Physical setup / instrument instructions where relevant.
+- One or more demonstrations (text, diagram, animation or audio where available).
+- Interactive knowledge check.
+- Practical exercise references.
+- Common beginner mistakes and corrective hints.
+- Completion criteria.
+- Optional extension / repeat practice.
+
+Keep each teaching segment short. Introduce one new core idea at a time. Avoid unexplained jargon and explain notation before expecting the learner to use it.
+
+## 3. Interaction patterns
+
+### Teach cards
+- One concept per card.
+- Short explanation and clear action.
+- Optional "show me" visual.
+- Learner can replay or revisit the explanation.
+
+### Fretboard activities
+- Ask the learner to find a named note or fret.
+- Highlight a string/fret target after an attempt or when help is requested.
+- Show note names and octave.
+- Explain the relationship between adjacent frets (semitones).
+- Do not imply that the application can verify the learner physically fretted the indicated position until Phase 2 audio recognition exists.
+
+### Rhythm activities
+- Count-in and visible beat indicator.
+- Configurable slow practice tempo.
+- Quarter notes, eighth notes and rests introduced progressively.
+- Learner taps or follows the visual/metronome pattern in Phase 1.
+- Be explicit that visual/tap results are not a measurement of bass playing accuracy.
+
+### Knowledge checks
+- Multiple choice, note matching, ordering and simple recall.
+- Immediate explanation after an answer.
+- Allow retry.
+- Track attempts and concepts needing revision.
+- Avoid trick questions.
+
+### Practice tasks
+- State exactly what to play, how to position hands and how many repetitions to attempt.
+- Provide a target tempo and a slower option.
+- Offer a self-check checklist for technique that cannot be measured by the app.
+- In Phase 1, use visual targets and metronome guidance; do not claim to hear or grade the bass performance.
+
+## 4. Daily learner journey
+
+The dashboard should show:
+- Current suggested day and stage.
+- Next recommended lesson.
+- Progress through the 30-day programme.
+- Recently practised skills.
+- A simple reminder of the current focus.
+- Quick access to tuner and resume practice.
+
+A suggested daily session is approximately 45–60 minutes:
+1. Warm-up — about 5 minutes.
+2. Technique lesson and practice — about 10 minutes.
+3. Fretboard concept — about 5–10 minutes.
+4. Rhythm / metronome — about 10 minutes.
+5. Main phrase or song application — about 15–20 minutes.
+6. Review — about 5 minutes.
+
+The learner may pause and resume. Do not penalise missed days or force calendar progression.
+
+## 5. Progression and mastery
+
+Progress should be skill-based, not simply time-based.
+
+Track:
+- Lesson viewed/completed.
+- Knowledge-check outcomes.
+- Exercise completion.
+- Metronome/tap task outcomes where applicable.
+- Repetition count.
+- Self-reported confidence, clearly labelled as self-reported.
+- Gate status and reasons.
+
+A progression gate:
+- Lists its prerequisite lesson/exercise IDs.
+- States the pass criteria before the attempt.
+- Requires repeatable success (normally at least two qualifying attempts).
+- Explains which skill needs more work when not passed.
+- Allows review and retry without penalty.
+
+Do not use a single opaque "bass skill" score. Show progress by skill area: instrument familiarity, fretboard, technique knowledge, rhythm and song readiness.
+
+## 6. AI coach behaviour
+
+The AI coach should feel like a patient, technically accurate bass tutor.
+
+It may:
+- Re-explain a lesson in simpler terms.
+- Give another example.
+- Explain why a quiz answer was wrong.
+- Suggest a short revision activity.
+- Help plan a practice session.
+- Explain music theory in the context of the current bass lesson.
+- Interpret actual saved progress and measured quiz/metronome results.
+- Help the learner break a song section into manageable chunks.
+
+It must:
+- Know the current lesson and learner progress supplied by the app.
+- Distinguish observed facts from learner self-report.
+- Never claim it heard the bass in Phase 1.
+- Never grade note accuracy, muting, fretting pressure, hand posture or timing from bass audio in Phase 1.
+- Avoid giving several new concepts at once when the learner is struggling.
+- Prefer one actionable correction at a time.
+- Encourage slower tempo and clean repetition rather than speed at the expense of control.
+- Explain uncertainty rather than inventing an answer.
+
+AI must be optional. All core lessons, exercises, tuner functions and progress tracking remain usable without it.
+
+## 7. First-song learning journey
+
+The Live Forever module should use a staged approach:
+1. Explain the song-learning goal and required skills.
+2. Introduce the beginner arrangement and its structure.
+3. Teach one short section at a time.
+4. Practise the notes and rhythm in each section using the visual guide and metronome.
+5. Repeat difficult phrases at a reduced tempo.
+6. Practise transitions between adjacent sections.
+7. Join sections into larger blocks.
+8. Complete a full guided run-through.
+9. Review completion and identify sections to revisit.
+
+The app must clearly label the arrangement as beginner-adapted. Song content must be project-authored, user-supplied or appropriately licensed. Do not reproduce unauthorised commercial tablature or recordings.
+
+Phase 1 completion means the learner has completed the guided full-arrangement practice journey. It must not claim verified note-perfect performance because audio-based performance assessment is deferred.
+
+## 8. Accessibility and usability
+
+- Responsive layout for Mac and iPad-sized screens.
+- Large tap targets for practice controls.
+- Clear typography and high contrast.
+- Keyboard-operable controls.
+- Avoid relying on colour alone to communicate correctness.
+- Provide text labels for visual indicators.
+- Allow instructions to be revisited without losing exercise progress.
+- Keep the active practice view visually calm and uncluttered.
+
+## 9. Acceptance tests
+
+1. A new learner can understand what to do next from the dashboard.
+2. A lesson explains a single concept and includes an active learning task.
+3. A learner can retry a quiz and see an explanation.
+4. A fretboard task displays the correct string/fret/note relationship.
+5. A rhythm task provides a count-in and visible beat/metronome guidance.
+6. A learner can pause and resume a lesson.
+7. Progress survives a page refresh.
+8. A failed gate explains what to revisit and does not block access to practice.
+9. The AI coach can explain a lesson using current context without claiming unobserved playing data.
+10. A learner can work through all sections of the beginner Live Forever arrangement and complete a guided full run-through.
+11. The application remains useful when the AI provider is unavailable.
