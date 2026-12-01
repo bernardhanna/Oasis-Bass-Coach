@@ -85,6 +85,12 @@ export type ExerciseEvidenceType =
   | "tap-measured"
   | "tuner-measured";
 
+export interface Phase1ExerciseCriteria {
+  minimumCorrectAnswers?: number;
+  requiredCorrectAnswerIds?: string[];
+  minimumQualifyingAttempts?: number;
+}
+
 export interface ExerciseDefinition {
   schemaVersion: 1;
   id: string;
@@ -97,7 +103,7 @@ export interface ExerciseDefinition {
   tempoBpm?: number;
   countInBeats?: number;
   targetEvents?: TargetNoteEvent[];
-  criteria?: ExerciseCriteria;
+  criteria?: Phase1ExerciseCriteria;
   feedbackHints?: string[];
 }
 ```
@@ -109,7 +115,7 @@ Phase 1 exercise criteria must only describe evidence that the exercise can actu
 The following contracts are reserved for the later audio practice engine. They must not be used to score Phase 1 exercises or infer that a learner played a note correctly.
 
 ```ts
-export interface ExerciseCriteria {
+export interface AudioPerformanceCriteria {
   minimumNoteAccuracyPercent?: number;
   maximumMedianTimingErrorMs?: number;
   minimumQualifyingAttempts?: number;
