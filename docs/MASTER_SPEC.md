@@ -110,7 +110,7 @@ Do not overwhelm the learner with music theory before it is needed. Introduce co
 
 ## 5. Mastery-based curriculum
 
-The detailed skill pathway, module outcomes, practice activities and acceptance criteria are maintained in [CURRICULUM.md](./CURRICULUM.md). The [visual learning specification](./VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](./EXERCISE_ENGINE_SPEC.md), and [AI tutor behaviour specification](./AI_TUTOR_SPEC.md) define how lessons are presented, assessed and coached. That document is the content-design reference; this master specification defines the product-level constraints.
+The detailed skill pathway, module outcomes, practice activities and acceptance criteria are maintained in [CURRICULUM.md](./CURRICULUM.md). Exact Phase 1 gates are defined in [PROGRESSION_GATES.md](./PROGRESSION_GATES.md). The [visual learning specification](./VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](./EXERCISE_ENGINE_SPEC.md), and [AI tutor behaviour specification](./AI_TUTOR_SPEC.md) define how lessons are presented, assessed and coached. That document is the content-design reference; this master specification defines the product-level constraints.
 
 The curriculum is data-driven and editable. It is organised into skill modules rather than days or weeks. The suggested sequence below establishes dependencies, not deadlines:
 
