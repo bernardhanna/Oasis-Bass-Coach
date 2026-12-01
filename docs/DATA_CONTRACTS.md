@@ -165,30 +165,53 @@ Do not infer physical technique, muting or hand posture from these audio-only co
 ## 5. Curriculum
 
 ```ts
-export interface CurriculumDay {
-  day: number;
+export interface SkillModule {
+  id: string;
+  title: string;
+  description: string;
+  order: number;
+  prerequisiteModuleIds: string[];
+  lessonIds: string[];
+  gateIds: string[];
+  estimatedPracticeMinutes?: number;
+}
+
+export interface LessonDefinition {
+  id: string;
+  moduleId: string;
   title: string;
   objective: string;
-  lessonIds: string[];
+  prerequisiteSkillIds: string[];
+  exerciseIds: string[];
   estimatedMinutes: number;
-  stageId: string;
+}
+
+export interface SkillDefinition {
+  id: string;
+  title: string;
+  description: string;
+  prerequisiteSkillIds: string[];
+  relatedLessonIds: string[];
 }
 
 export interface ProgressionGate {
   id: string;
   title: string;
   description: string;
+  prerequisiteSkillIds: string[];
   requiredExerciseIds: string[];
   minimumQualifyingAttempts: number;
   criteria: ExerciseCriteria;
 }
 
 export interface LearnerProgress {
-  schemaVersion: 1;
+  schemaVersion: 2;
   completedLessonIds: string[];
   completedExerciseIds: string[];
+  masteredSkillIds: string[];
   masteredGateIds: string[];
-  currentSuggestedDay: number;
+  moduleStatuses: Record<string, "locked" | "available" | "in-progress" | "mastered">;
+  nextRecommendedLessonId: string | null;
   updatedAt: string;
 }
 ```
