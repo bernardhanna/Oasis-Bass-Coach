@@ -110,7 +110,7 @@ Do not overwhelm the learner with music theory before it is needed. Introduce co
 
 ## 5. Mastery-based curriculum
 
-The detailed skill pathway, module outcomes, practice activities and acceptance criteria are maintained in [CURRICULUM.md](./CURRICULUM.md). That document is the content-design reference; this master specification defines the product-level constraints.
+The detailed skill pathway, module outcomes, practice activities and acceptance criteria are maintained in [CURRICULUM.md](./CURRICULUM.md). The [visual learning specification](./VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](./EXERCISE_ENGINE_SPEC.md), and [AI tutor behaviour specification](./AI_TUTOR_SPEC.md) define how lessons are presented, assessed and coached. That document is the content-design reference; this master specification defines the product-level constraints.
 
 The curriculum is data-driven and editable. It is organised into skill modules rather than days or weeks. The suggested sequence below establishes dependencies, not deadlines:
 
@@ -281,6 +281,8 @@ Do not collapse measures into a single opaque score. Phase 1 reports only metric
 Do not claim to measure finger technique, muting quality or hand posture from a mono audio signal. Those require separate observation or should be presented as self-check guidance.
 
 ## 14. AI tutor
+
+The detailed behavioural contract is defined in [AI_TUTOR_SPEC.md](./AI_TUTOR_SPEC.md). The tutor must be candid and corrective when the learner is wrong; it must never offer false validation or claim evidence it does not have. It is a supportive instructor, not an agreeable cheerleader.
 
 The tutor can:
 - Explain beginner bass concepts.
