@@ -41,6 +41,8 @@ Standard four-string tuning:
 
 ## 2. Audio observations
 
+Phase 1 uses the pitch observation contract only for the standalone tuner. Note-onset observations and exercise-level performance events are reserved for the later full audio practice engine. Do not connect tuner readings to exercise scoring in Phase 1.
+
 ```ts
 export interface AudioInputStatus {
   deviceId: string | null;
