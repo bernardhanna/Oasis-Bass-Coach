@@ -39,13 +39,12 @@ Thirty days is the target schedule, not a guarantee of mastery. Progression is b
 - Responsive learning application.
 - Data-driven 30-day curriculum.
 - Beginner lessons and exercises.
-- Audio input selection and diagnostics.
-- Bass pitch detection.
-- Built-in chromatic bass tuner.
+- Built-in chromatic bass tuner, including the minimum audio input and pitch-estimation capability required for tuning.
+- Tuner input selection, signal-level feedback and diagnostics.
 - Four-string virtual fretboard.
 - Metronome and simple timed exercises.
-- Basic note-by-note target comparison.
-- Session assessment and local progress persistence.
+- Visual/metronome-led exercises that do not depend on audio recognition.
+- Session completion, learning progress and local persistence.
 - AI tutor with explicit limits on what it can claim.
 - Optional Open Notebook knowledge integration.
 - First-song learning module for Live Forever.
@@ -185,25 +184,32 @@ Open-string reference frequencies:
 
 Support configurable concert pitch reference, default A4=440 Hz. Do not infer the played string solely from pitch where the same pitch is available at multiple fretboard positions.
 
-## 9. Audio engine requirements
+## 9. Phase 1 tuner audio requirements
 
-- Browser audio capture through supported Web APIs.
-- AudioWorklet for processing where supported.
-- Device enumeration and selection.
-- Input-level meter.
-- Pitch estimate and confidence.
-- Note onset estimate.
-- Silence/no-signal handling.
-- Filtering/smoothing to reduce unstable readings.
-- Explicit handling of low fundamentals, especially E1.
-- Graceful errors for denied permissions or disconnected devices.
-- Diagnostics that expose enough information to investigate latency and false detections.
+Phase 1 includes only the audio capability required to tune the physical bass reliably. It is not the full OpenOasis Bass practice-recognition engine.
 
-Evaluate YIN, McLeod Pitch Method or another suitable monophonic fundamental estimator. Select based on real bass tests, not popularity alone.
+- Capture audio from a selected supported input device through browser media APIs.
+- Show device selection, permission state and an input-level meter.
+- Estimate the fundamental frequency of one ringing open string at a time.
+- Show a confidence/quality indicator and suppress unstable readings.
+- Handle silence, background noise, denied permissions and disconnected devices.
+- Validate all four open strings, with particular attention to low E1.
+- Process locally; never send live tuner audio to an LLM.
 
-Audio processing and note scoring must be deterministic and local. The LLM must not be in the real-time audio loop.
+A suitable monophonic estimator (for example YIN or McLeod Pitch Method) must be selected and validated with a real bass. This limited tuner pipeline must be kept separate from later note-onset, duration, exercise-event and performance-scoring capabilities.
 
-## 10. Tuner requirements
+## 10. Deferred full audio practice engine
+
+The following belong to a later phase, not Phase 1:
+- General-purpose real-time note recognition during exercises.
+- Note-onset and note-duration measurement for exercise scoring.
+- Target-versus-played note matching.
+- Timing deviation and live performance assessment.
+- Audio-driven exercise progression and automated performance reports.
+
+These later capabilities may reuse proven tuner DSP components, but must be designed and tested as a separate increment.
+
+## 11. Tuner requirements
 
 Build a chromatic tuner with a bass-friendly default display:
 - Detected note and octave.
@@ -218,7 +224,7 @@ Build a chromatic tuner with a bass-friendly default display:
 
 Tuning correctness must be compared against a trusted reference tuner or calibrated tone source. Synthetic test tones are useful but do not replace physical validation.
 
-## 11. Fretboard requirements
+## 12. Fretboard requirements
 
 - Four strings in standard tuning.
 - At least 12 frets visible, with layout adaptable to screen size.
@@ -230,7 +236,7 @@ Tuning correctness must be compared against a trusted reference tuner or calibra
 
 Fretboard is a teaching visualisation, not a live LED hardware controller.
 
-## 12. Exercise engine
+## 13. Exercise engine
 
 Initial exercise types:
 1. Open-string identification and playing.
@@ -249,17 +255,14 @@ An exercise definition must be serialisable and data-driven. Include targets, ti
 
 The Phase 1 exercise renderer may use a simple staffless note sequence / tab-like row and fretboard highlight. It does not need a sophisticated scrolling tab interface.
 
-## 13. Assessment and scoring
+## 14. Assessment and scoring
 
-Record distinct measures:
-- Target notes.
-- Detected notes.
+Phase 1 records learning and exercise completion, quiz results, metronome task outcomes and attempt history. It does not claim to measure played-note accuracy or timing from audio. The following audio-derived measures are deferred until the full audio practice engine is implemented:
+- Target notes versus detected notes.
 - Correct / incorrect / missed notes.
-- Pitch confidence.
+- Pitch confidence within an exercise.
 - Timing error in milliseconds.
 - Note duration where measurable.
-- Exercise completion.
-- Attempt history.
 
 Report separate dimensions:
 - Note accuracy.
@@ -267,7 +270,7 @@ Report separate dimensions:
 - Completion.
 - Repeatability.
 
-Do not collapse these into a single opaque score. Explain metrics in beginner-friendly language. Use configurable exercise thresholds. If audio confidence is too low, classify the event as uncertain rather than incorrect.
+Do not collapse measures into a single opaque score. Phase 1 reports only metrics it can actually observe (for example lesson completion, quiz answers and metronome exercise results). Later audio scoring must classify low-confidence events as uncertain rather than incorrect.
 
 Do not claim to measure finger technique, muting quality or hand posture from a mono audio signal. Those require separate observation or should be presented as self-check guidance.
 
@@ -277,7 +280,7 @@ The tutor can:
 - Explain beginner bass concepts.
 - Explain lesson instructions and terminology.
 - Answer learner questions.
-- Explain measured exercise results.
+- Explain measured learning results and, once Phase 2 exists, measured audio exercise results.
 - Recommend the next exercise based on curriculum state and actual metrics.
 - Help the learner understand the first song's structure and practice plan.
 
@@ -356,24 +359,23 @@ Design principles:
 
 Agents must smoke-test continuously during implementation and follow the repository's mandatory Superpowers verification workflow before completion. See [AGENT_RULES.md](../AGENT_RULES.md).
 
-## 19. Phase 1 completion gate
+## 20. Phase 1 completion gate
 
 Phase 1 is complete when:
 - The app launches and retains progress.
-- The tuner works with real bass input.
-- Pitch detection has been tested on all four open strings, including low E1.
+- The built-in tuner works with real bass input and has been validated on all four open strings, including low E1.
 - Beginner curriculum lessons and exercises are usable.
 - Rhythm and metronome exercises provide meaningful feedback.
-- Assessment results are based on actual measured events.
+- Quiz, metronome and exercise feedback are based on results the application actually measures; no audio-based performance claims are made in Phase 1.
 - The learner can practise the complete permitted Live Forever beginner arrangement.
 - A full run-through and report are available.
 - Core learning remains available if AI or Open Notebook is offline.
 - All acceptance tests and hardware checks are honestly reported.
 
-## 20. Future phases
+## 21. Future phases
 
-### Phase 2 — Advanced practice engine
-PickHero-inspired scrolling tablature, playhead tracking, wait mode, tempo reduction, looping, MIDI/Guitar Pro import and more sophisticated performance feedback.
+### Phase 2 — Full audio practice engine and advanced practice
+General real-time note recognition, onset/duration analysis, target-versus-played scoring, timing feedback and audio-based performance reports. Then add PickHero-inspired scrolling tablature, playhead tracking, wait mode, tempo reduction, looping and MIDI/Guitar Pro import.
 
 ### Phase 3 — Song intelligence
 Permitted audio import, source separation research, candidate transcription, manual verification workflows and a growing Oasis song library.
