@@ -108,9 +108,10 @@ Common mistakes:
 - Turning the wrong tuning machine.
 
 Mastery evidence:
-- App confirms stable tuner readings close to each open-string target on two passes.
-- Learner confirms the string names and tuning-machine mapping.
-- Hardware acceptance must be validated on the real bass; generated tones alone are insufficient.
+- Tuner obtains stable, high-confidence readings close to each target on two complete passes, using a provisional ±5-cent target.
+- Learner correctly matches each tuning machine to its string.
+- If the real instrument/interface is unavailable, this is blocked or incomplete, never passed using synthetic tones.
+- Hardware acceptance must be validated on the real bass, especially low E1.
 
 ### A03 — Position, posture and instrument support
 
@@ -148,16 +149,16 @@ Mastery evidence:
 
 Teach:
 - Resting-hand options and thumb anchoring, without forcing one universal style.
-- Pluck with the side/pad of the index finger and alternate to middle finger as introduced.
-- Pull through the string in a controlled way rather than aggressively snapping it.
+- Begin with one comfortable plucking finger; introduce systematic index/middle alternation in B01.
+- Use a small, controlled movement rather than aggressively snapping the string.
 - Allow the string to ring, then stop it deliberately.
 - Start at a low, comfortable volume.
 
 Exercises:
-- Play each open string individually.
-- Alternate index and middle fingers on one string.
-- Play four evenly spaced open notes with a metronome.
+- Play each open string individually, one at a time.
+- Play four evenly spaced open notes using one comfortable plucking finger.
 - Practise starting and stopping a note deliberately.
+- Add a slow metronome only after the learner can produce and stop an open note comfortably.
 
 Common mistakes:
 - Pulling the string too far away from the body.
@@ -522,8 +523,8 @@ Mastery evidence:
 Teach:
 - D and G open-string references.
 - Octave means the same note name at a higher or lower pitch.
-- Show common octave shapes on adjacent strings, with clear string/fret labels.
-- Explain that octave shapes depend on the tuning interval between strings.
+- In standard E-A-D-G tuning, show the adjacent-string octave shape: move two strings higher and two frets higher (for example, E-string fret 3 to D-string fret 5).
+- Explain that the shape changes for non-adjacent string pairs; always name both strings and frets.
 
 Exercises:
 - Find target notes on D and G.
@@ -533,7 +534,7 @@ Exercises:
 
 Common mistakes:
 - Treating octave as “eight frets” in every situation.
-- Assuming octave shapes are identical without checking which string pair is being used.
+- Applying an adjacent-string octave shape to a non-adjacent string pair.
 - Mixing up string order.
 
 Mastery evidence:
