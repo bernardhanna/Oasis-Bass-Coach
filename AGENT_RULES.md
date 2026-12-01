@@ -44,7 +44,7 @@ If hardware is not available, mark the hardware smoke test BLOCKED or NOT RUN. N
 
 ## 3. Superpowers verification before completion
 
-Use the installed Superpowers workflow/skill for verification before claiming work is complete, where available in the agent environment. In particular, follow its verification-before-completion discipline.
+Before claiming any task or slice is complete, agents MUST invoke and follow the Superpowers `verification-before-completion` skill. Do not treat this as optional. If the skill is unavailable in the agent environment, report that explicitly, perform the manual verification checklist below, and mark the Superpowers verification requirement BLOCKED rather than claiming full completion. The project owner must resolve the missing skill before the slice can be marked COMPLETE.
 
 Regardless of skill availability, the minimum required verification is:
 
