@@ -94,7 +94,7 @@ The app does not verify that unwanted strings are actually silent.
 Failure action: replay the demonstration and practise stopping one open string before adding a second string.
 
 ### G-C1 — Pulse and metronome fundamentals
-**Lessons:** C01–C02 | **Prerequisites:** G-A3 | **Evidence:** Pulse/BPM knowledge and measured tapping.
+**Lessons:** C01–C02 | **Prerequisites:** G-A1 | **Evidence:** Pulse/BPM knowledge and measured tapping. A bass is not required for counting or tapping exercises.
 
 Pass when:
 - At least 4 of 5 pulse/metronome questions are correct in each of two rounds.
@@ -118,7 +118,7 @@ Tap results are separate. This verifies rhythm understanding, not physical bass 
 Failure action: return to one beat, add the "and" subdivision, then introduce rests.
 
 ### G-D1 — Fretboard orientation and E/A note locations
-**Lessons:** D01–D03 | **Prerequisites:** G-A1, G-A3 | **Evidence:** Virtual fretboard selection.
+**Lessons:** D01–D03 | **Prerequisites:** G-A1 | **Evidence:** Virtual fretboard selection. These are app-based theory/retrieval skills and can be learned before the learner owns a bass.
 
 Pass when:
 - Learner answers at least 9 of 10 mixed E/A-string note-location questions correctly in each of two shuffled rounds.
@@ -176,7 +176,7 @@ Report only **Guided arrangement completed**. Do not report "song mastered", "pl
 - A gate controls progression only to material that genuinely depends on its prerequisites; it never blocks the tuner, free practice, revision or optional song exploration.
 - Live Forever sections unlock individually when their own note, rhythm and technique prerequisites are available. Do not wait for every D/E enrichment lesson before exposing an accessible song section.
 - Learners may preview later lessons while a prerequisite is incomplete. Explain the prerequisite rather than hiding the content.
-- If a gate is blocked by unavailable hardware or an unimplemented device capability, explain why and allow unaffected learning to continue.
+- If a gate is blocked by unavailable hardware or an unimplemented device capability, explain why and allow unaffected learning to continue. In particular, lack of a bass/interface must not block pulse, rhythm theory, virtual fretboard learning, note-name quizzes or lesson previews.
 - No calendar pacing, daily quota, streak or penalty for returning after a break.
 
 ## 5. Required progress evidence
