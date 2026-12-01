@@ -32,4 +32,4 @@ All agents must follow [AGENT_RULES.md](AGENT_RULES.md). In particular:
 - Backend-mediated AI integrations.
 - Open Notebook as an optional knowledge backend, not a runtime dependency for core learning.
 
-Start with [the master specification](docs/MASTER_SPEC.md), [the mastery-based curriculum](docs/CURRICULUM.md), [the detailed lesson catalogue](docs/LESSON_CATALOG.md), [the learning experience](docs/LEARNING_EXPERIENCE.md), [the architecture](docs/ARCHITECTURE.md), [the data contracts](docs/DATA_CONTRACTS.md) and [the implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md).
+Start with [the master specification](docs/MASTER_SPEC.md), [the mastery-based curriculum](docs/CURRICULUM.md), [the detailed lesson catalogue](docs/LESSON_CATALOG.md), [the learning experience](docs/LEARNING_EXPERIENCE.md), [visual learning and practice UI](docs/VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](docs/EXERCISE_ENGINE_SPEC.md), [AI tutor behaviour](docs/AI_TUTOR_SPEC.md), [the architecture](docs/ARCHITECTURE.md), [the data contracts](docs/DATA_CONTRACTS.md) and [the implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md).
