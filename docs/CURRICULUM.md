@@ -146,7 +146,7 @@ Learning sequence:
 
 **Completion gate:** Learner has worked through every section and completed the guided full-arrangement practice sequence. The Phase 1 report must say that the guided arrangement was completed; it must not claim verified note-perfect performance.
 
-Song material must be project-authored, user-supplied or appropriately licensed. Do not commit unauthorised commercial tablature or recordings.
+This is a personal-use project. Support local user-provided/imported and project-authored song material without a licensing subsystem. Keep imported commercial tablature/recordings local and out of the public source repository; do not redistribute them.
 
 ## 3. Cross-module review and retention
 
