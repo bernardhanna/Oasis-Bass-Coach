@@ -363,7 +363,7 @@ Phase 1 is complete when:
 - The built-in tuner works with real bass input and has been validated on all four open strings, including low E1.
 - Beginner curriculum lessons and exercises are usable.
 - Rhythm and metronome exercises provide meaningful feedback.
-- Quiz, metronome and exercise feedback are based on results the application actually measures; no audio-based performance claims are made in Phase 1.
+- Quiz, metronome and audio exercise feedback are based on results the application actually measures; uncertain events are not falsely scored.
 - The learner can practise the complete personal-use Live Forever beginner arrangement with audio-assisted note feedback.
 - A guided full run-through and evidence-based report show pitch and calibrated onset-timing results, while clearly identifying uncertain or unavailable measurements.
 - Core learning remains available if AI or Open Notebook is offline.
