@@ -187,7 +187,7 @@ Reports must separate:
 - **Measured:** derived from app-observed interaction or tap timestamps.
 - **Knowledge:** quiz/recall correctness.
 - **Self-reported:** learner says they completed or felt confident.
-- **Audio-measured:** confidence-qualified pitch events and calibrated onset timing.
+- **Audio-measured:** confidence-qualified pitch events, target coverage, note accuracy and calibrated onset timing.
 - **Not assessed:** physical playing quality, exact fingering/string choice where pitch is ambiguous, muting and note-duration quality not observable/reliably measurable in Phase 1.
 
 Do not produce one opaque overall performance score. A clearly labelled note-accuracy percentage is allowed when based on confidence-qualified matched note events with its denominator explained. Timing is a separate metric and is unavailable until calibrated. Session summaries must state what was measured and what was not.
