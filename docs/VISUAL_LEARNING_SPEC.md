@@ -80,7 +80,7 @@ It should include:
 - A self-check panel for physical technique the app cannot measure.
 - A clear statement of the evidence being collected for the exercise.
 
-For a note-finding exercise, the learner can select a fretboard location and receive deterministic correctness feedback. For a physical playing exercise, the app may guide the learner visually but must not claim to know what was physically played.
+For a note-finding exercise, the learner can select a fretboard location and receive deterministic correctness feedback. For an audio-assisted playing exercise, the app compares detected pitch events with the target sequence and reports confidence-aware results. It cannot confirm exact string/fret/finger choice where the same pitch exists at multiple positions, or assess physical technique.
 
 ### 4.1 Assistance modes
 
@@ -89,7 +89,7 @@ For a note-finding exercise, the learner can select a fretboard location and rec
 - **Recall mode:** hide some labels and ask the learner to retrieve the information.
 - **Song practice mode:** show the current phrase/section, note targets and rhythm with adjustable tempo.
 
-These are display/teaching modes, not audio-verification modes.
+Learn, guided and recall modes are display/teaching modes. Song practice mode may also use the shared audio engine to show detected pitch events and measured results when an input is connected and signal confidence is sufficient.
 
 ## 5. Rhythm and metronome display
 
