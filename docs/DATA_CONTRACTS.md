@@ -41,7 +41,7 @@ Standard four-string tuning:
 
 ## 2. Audio observations
 
-Phase 1 uses the pitch observation contract only for the standalone tuner. Note-onset observations and exercise-level performance events are reserved for the later full audio practice engine. Do not connect tuner readings to exercise scoring in Phase 1.
+Phase 1 uses shared pitch observations for tuner and practice modes. Practice mode additionally segments note onsets into events and compares them with exercise targets. Continuous pitch frames must not be scored as separate note events.
 
 ```ts
 export interface AudioInputStatus {
@@ -70,6 +70,29 @@ export interface NoteOnsetObservation {
   strength: number;
   confidence: number;
 }
+
+export interface DetectedNoteEvent {
+  id: string;
+  startedAtMs: number;
+  endedAtMs: number | null;
+  frequencyHz: number | null;
+  midiNote: number | null;
+  noteName: string | null;
+  pitchConfidence: number;
+  onsetConfidence: number;
+  status: "candidate" | "confirmed" | "uncertain";
+  qualityFlags: string[];
+}
+
+export interface AudioCalibration {
+  deviceId: string | null;
+  browserKey: string;
+  sampleRateHz: number;
+  inputLatencyMs: number | null;
+  outputSchedulingLatencyMs: number | null;
+  timingCalibrationStatus: "not-run" | "passed" | "failed" | "unsupported";
+  calibratedAt: string | null;
+}
 ```
 
 Confidence must be normalised and documented for the selected algorithm. Do not interpret a low-confidence pitch as a definitive wrong note.
@@ -83,7 +106,8 @@ export type ExerciseEvidenceType =
   | "learner-self-checked"
   | "guided-completion"
   | "tap-measured"
-  | "tuner-measured";
+  | "tuner-measured"
+  | "audio-note-measured";
 
 export interface Phase1ExerciseCriteria {
   minimumCorrectAnswers?: number;
@@ -110,43 +134,64 @@ export interface ExerciseDefinition {
 
 Phase 1 exercise criteria must only describe evidence that the exercise can actually collect. Do not attach bass note-accuracy, pitch-confidence or bass-playing timing thresholds to Phase 1 physical exercises.
 
-## 4. Phase 2+ audio performance contracts
+## 4. Phase 1 audio performance contracts
 
-The following contracts are reserved for the later audio practice engine. They must not be used to score Phase 1 exercises or infer that a learner played a note correctly.
+These contracts describe measurable pitch and onset evidence. They do not prove physical fingering, exact string/fret position, muting or posture. Audio criteria are valid only for exercises that explicitly require audio input and have passed the relevant device/browser calibration.
 
 ```ts
 export interface AudioPerformanceCriteria {
   minimumNoteAccuracyPercent?: number;
-  maximumMedianTimingErrorMs?: number;
+  maximumMedianAbsoluteOnsetErrorMs?: number;
   minimumQualifyingAttempts?: number;
   minimumPitchConfidence?: number;
+  maximumPitchDeviationCents?: number;
+  timingCalibrationRequired?: boolean;
 }
 
-export type PerformanceStatus = "correct" | "incorrect" | "missed" | "uncertain";
+export type PerformanceStatus = "correct" | "incorrect" | "missed" | "uncertain" | "extra";
 
 export interface PerformanceEvent {
-  targetEventId: string;
-  targetMidiNote: number;
+  targetEventId: string | null;
+  detectedEventId: string | null;
+  targetMidiNote: number | null;
   detectedMidiNote: number | null;
-  targetTimeMs: number;
+  targetTimeMs: number | null;
   detectedTimeMs: number | null;
   timingErrorMs: number | null;
   pitchConfidence: number;
+  onsetConfidence: number;
+  pitchDeviationCents: number | null;
   status: PerformanceStatus;
 }
 
 export interface ExerciseAttemptMetrics {
-  noteAccuracyPercent: number | null;
-  medianAbsoluteTimingErrorMs: number | null;
-  missedNotes: number;
+  targetNoteCount: number;
+  correctNotes: number;
   incorrectNotes: number;
+  missedNotes: number;
   uncertainNotes: number;
+  extraNotes: number;
+  noteAccuracyPercent: number | null;
+  medianAbsoluteOnsetErrorMs: number | null;
+  timingAssessmentStatus: "available" | "uncalibrated" | "unsupported" | "insufficient-evidence";
   completed: boolean;
   durationMs: number;
 }
+
+export interface TargetNoteEvent {
+  id: string;
+  midiNote: number;
+  startTimeMs: number;
+  durationMs?: number;
+  stringNumber?: BassStringNumber;
+  fret?: number;
+  velocityHint?: number;
+  label?: string;
+}
 ```
 
-Do not infer physical technique, muting or hand posture from these audio-only contracts. Phase 1 may record tap timestamps for a tap exercise, but those are not bass-playing performance events.
+A detected pitch can confirm note identity but cannot prove the intended string/fret where the same pitch is available at multiple positions. Target duration is a visual/metronome guide in Phase 1, not a graded audio criterion. Low-confidence detections must be uncertain, never forced into correct/incorrect.
+
 ## 5. Curriculum
 
 ```ts
@@ -219,12 +264,12 @@ export interface SongArrangement {
   title: string;
   artist: string;
   arrangementLevel: "beginner" | "developing" | "original";
-  contentSource: "project-authored" | "user-supplied" | "licensed";
+  contentSource: "project-authored" | "user-imported" | "user-authored";
   sections: SongSection[];
 }
 ```
 
-Do not add copyrighted commercial tab content to the repository unless its use and redistribution are permitted. A project-authored exercise inspired by general bass-learning concepts must not be presented as an official transcription.
+This is a personal-use learning project; do not build a licensing or marketplace subsystem. Locally imported/user-provided song material should stay outside the public source repository by default and must not be redistributed. Preserve source/author metadata for the learner's own organisation. Do not imply that a project-authored exercise is an official transcription.
 
 ## 7. AI tutor context
 
@@ -234,6 +279,7 @@ export interface TutorContext {
   currentExerciseId?: string;
   masteredGateIds: string[];
   recentAttemptSummaries: ExerciseAttemptMetrics[];
+  latestAudioAttempt?: ExerciseAttemptMetrics;
   learnerQuestion: string;
 }
 
