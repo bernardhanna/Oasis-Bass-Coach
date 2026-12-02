@@ -171,7 +171,7 @@ Failure action: return to the shorter phrase, practise the transition alone, and
 **Lessons:** F01–F05 | **Prerequisites:** Relevant A–E skills for each song section.
 
 Pass when:
-- All sections in the approved beginner arrangement have been opened and their learning steps completed.
+- All sections in the locally available beginner arrangement have been opened and their learning steps completed.
 - Learner completes each section's note-location and rhythm preparation tasks.
 - Learner completes all required section-joining steps.
 - Learner completes one guided full-arrangement run-through and reflection.
