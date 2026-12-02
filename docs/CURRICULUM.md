@@ -134,7 +134,7 @@ The song module is introduced in small pieces as soon as the learner has the nec
 
 Learning sequence:
 1. Understand the song's structure and the bass player's role.
-2. Review the permitted beginner arrangement and its notation conventions.
+2. Review the locally imported or project-authored beginner arrangement and its notation conventions.
 3. Learn the first short phrase.
 4. Identify the notes and string/fret positions.
 5. Practise its rhythm with a metronome.
@@ -215,7 +215,7 @@ The session planner should adapt to the learner's current focus. It must not for
 5. Failed gates recommend specific revision activities.
 6. Previously learned skills recur in later modules.
 7. Live Forever is introduced progressively after relevant prerequisites.
-8. The learner can complete a guided run-through of the complete permitted beginner arrangement.
+8. The learner can complete a guided run-through of the complete locally available beginner arrangement.
 9. Dashboard language never describes the learner as late or behind.
 10. Progress is preserved across sessions and browser refreshes.
 11. No Phase 1 assessment claims to measure bass audio performance; the tuner remains a separate utility.
