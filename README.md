@@ -13,7 +13,7 @@ The curriculum is an intensive, mastery-based learning pathway. It has no fixed 
 - **Oasis Bass Coach:** curriculum, lessons, exercises, progression, AI tutor and progress tracking.
 - **OpenOasis Bass (future practice engine):** reusable audio detection, fretboard, practice scoring and eventually advanced tab-following capabilities.
 
-Phase 1 includes a standalone tuner but defers general real-time note recognition, audio-based exercise scoring, PickHero-style scrolling tablature and automated transcription.
+Phase 1 includes a shared local audio engine for the built-in tuner and monophonic note recognition in guided exercises. It can compare detected pitches with targets and report calibrated onset timing. It does not assess physical technique, exact fingering, note duration or muting. PickHero-style scrolling tablature and automated transcription remain deferred.
 
 ## Development workflow
 
@@ -27,9 +27,9 @@ All agents must follow [AGENT_RULES.md](AGENT_RULES.md). In particular:
 ## Initial technical direction
 
 - React, TypeScript, Vite and Tailwind.
-- Web Audio API and AudioWorklet for local tuner processing.
+- Web Audio API and AudioWorklet for shared tuner and practice audio processing.
 - IndexedDB for local progress.
 - Backend-mediated AI integrations.
 - Open Notebook as an optional knowledge backend, not a runtime dependency for core learning.
 
-Start with [the master specification](docs/MASTER_SPEC.md), [the mastery-based curriculum](docs/CURRICULUM.md), [the detailed lesson catalogue](docs/LESSON_CATALOG.md), [the learning experience](docs/LEARNING_EXPERIENCE.md), [visual learning and practice UI](docs/VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](docs/EXERCISE_ENGINE_SPEC.md), [AI tutor behaviour](docs/AI_TUTOR_SPEC.md), [the architecture](docs/ARCHITECTURE.md), [the data contracts](docs/DATA_CONTRACTS.md) and [progression gates](docs/PROGRESSION_GATES.md), [the bass teaching quality standard](docs/BASS_TEACHING_QUALITY_STANDARD.md), [the implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md).
+Start with [the master specification](docs/MASTER_SPEC.md), [the mastery-based curriculum](docs/CURRICULUM.md), [the detailed lesson catalogue](docs/LESSON_CATALOG.md), [the learning experience](docs/LEARNING_EXPERIENCE.md), [visual learning and practice UI](docs/VISUAL_LEARNING_SPEC.md), [exercise engine and mastery rules](docs/EXERCISE_ENGINE_SPEC.md), [AI tutor behaviour](docs/AI_TUTOR_SPEC.md), [the architecture](docs/ARCHITECTURE.md), [the data contracts](docs/DATA_CONTRACTS.md) and [progression gates](docs/PROGRESSION_GATES.md), [the bass teaching quality standard](docs/BASS_TEACHING_QUALITY_STANDARD.md), [audio engine specification](docs/AUDIO_ENGINE_SPEC.md), [the implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md) and [agent handoff](docs/AGENT_HANDOFF.md).
