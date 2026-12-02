@@ -24,11 +24,11 @@ A learner can:
 2. Tune standard E-A-D-G tuning using the built-in tuner.
 3. Identify the four strings and basic fretboard positions.
 4. Learn and practise basic fretting-hand and plucking-hand technique using clear demonstrations and self-checks.
-5. Work through simple note sequences and rhythms with visual and metronome guidance.
+5. Play simple note sequences with audio feedback and practise rhythms with visual and metronome guidance.
 6. Complete foundational exercises with feedback based only on evidence the app actually measures.
-7. Learn a complete beginner-adapted Live Forever bass arrangement, supplied in a permitted format.
+7. Learn a complete beginner-adapted Live Forever bass arrangement from locally available or user-provided content.
 8. Follow a guided full-arrangement practice sequence at a suitable learner-selected tempo.
-9. Review an evidence-based learning report that clearly separates verified knowledge, tuner results, self-checked practice and guided completion.
+9. Review an evidence-based learning report that separates verified knowledge, tuner results, audio-measured pitch/timing, self-checked technique and guided completion.
 
 Phase 1 includes real-time monophonic note recognition for guided exercises and song phrases. It can report pitch matches, missed/incorrect/uncertain notes and onset timing where calibration is valid. It must not claim to verify physical technique, exact string/fret fingering, muting quality or note-duration accuracy.
 
@@ -265,7 +265,7 @@ Report separate dimensions:
 - Completion.
 - Repeatability.
 
-Do not collapse measures into a single opaque score. Phase 1 reports only metrics it can actually observe (for example lesson completion, quiz answers and metronome exercise results). Later audio scoring must classify low-confidence events as uncertain rather than incorrect.
+Do not collapse measures into a single opaque score. Phase 1 reports only metrics it can actually observe. Audio note accuracy must show its denominator and exclude uncertain events from definitive correct/incorrect totals. Timing is a separate metric and is unavailable until calibration passes.
 
 Do not claim to measure finger technique, muting quality or hand posture from a mono audio signal. Those require separate observation or should be presented as self-check guidance.
 
