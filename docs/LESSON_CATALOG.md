@@ -226,8 +226,8 @@ Common mistakes:
 - Increasing speed before movement is controlled.
 
 Mastery evidence:
-- Learner completes a sequence of alternating-finger practice at the prescribed slow tempo and passes a sequence-order quiz.
-- Physical alternation is self-reported, not detected by the app.
+- Learner completes an audio-assisted sequence with the expected pitches detected and passes a sequence-order quiz.
+- The app does not infer index/middle finger alternation from pitch events; physical alternation remains self-reported.
 
 ### B02 — Fretting-hand finger placement and movement
 
@@ -673,7 +673,7 @@ Mastery evidence:
 **Prerequisites:** A01–A05 and the relevant B/C/D skills for each song phrase.  
 **Content requirement:** This is a personal-use project; support locally imported/user-provided and project-authored beginner arrangements. Do not build a commercial licensing subsystem. Keep imported commercial tab/audio files local and out of the public source repository; do not redistribute them.
 
-The song should be represented as ordered sections with note events, string/fret targets, rhythm, tempo guidance, learning notes and prerequisite skill IDs. Do not invent the actual bass line in lesson copy. The arrangement content must be separately reviewed for provenance and permission.
+The song should be represented as ordered sections with note events, string/fret targets, rhythm, tempo guidance, learning notes and prerequisite skill IDs. Do not invent the actual bass line in lesson copy. Record the local import/source metadata for the learner's own organisation. Do not add imported song assets to the public repository.
 
 ### F01 — Song structure and bass role
 
@@ -710,7 +710,8 @@ Exercises:
 - Self-check for relaxed hands and clean note changes.
 
 Mastery evidence:
-- Complete the guided phrase steps and note/fret quiz. Do not claim the bass phrase was played correctly.
+- Complete the guided phrase steps and note/fret quiz.
+- Audio exercise report shows detected target-pitch matches and any uncertain/missed notes. Onset timing is shown only when calibrated. Do not infer exact fingering or technique.
 
 ### F03 — Learn remaining sections
 
