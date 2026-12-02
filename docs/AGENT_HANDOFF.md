@@ -76,8 +76,8 @@ First actions:
 6. Add or update .gitignore so local imports under content/local/ and environment secrets are never committed.
 7. Add a minimal browser smoke-test path.
 8. Build a responsive app shell with navigation placeholders for Dashboard, Learn, Practice, Tuner and Settings. Placeholders must be clearly labelled as not yet implemented; do not imply features work.
-8. Run the app and smoke-test the initial route at a Mac viewport and an iPad-sized viewport.
-9. Commit small verified increments to the canonical repository and report exact evidence.
+9. Run the app and smoke-test the initial route at a Mac viewport and an iPad-sized viewport.
+10. Commit small verified increments to the canonical repository and report exact evidence.
 
 Do not implement the audio DSP, curriculum or AI tutor in this slice.
 
