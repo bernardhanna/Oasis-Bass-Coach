@@ -144,7 +144,7 @@ Learning sequence:
 9. Complete a guided full-arrangement run-through.
 10. Review the learning journey and choose what to improve next.
 
-**Completion gate:** Learner has worked through every section and completed the guided full-arrangement practice sequence. The Phase 1 report must say that the guided arrangement was completed; it must not claim verified note-perfect performance.
+**Completion gate:** Learner has worked through every section and completed the audio-assisted full-arrangement practice sequence where hardware is available. The report separates detected pitch matches, calibrated onset timing and any uncertain events from self-checked technique. If audio is unavailable, record guided completion only; do not label it an audio-verified run.
 
 This is a personal-use project. Support local user-provided/imported and project-authored song material without a licensing subsystem. Keep imported commercial tablature/recordings local and out of the public source repository; do not redistribute them.
 
