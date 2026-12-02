@@ -35,12 +35,12 @@ Examples:
 - Verify controls respond and expected state changes appear.
 - Refresh and confirm persisted state where applicable.
 - Check browser console and application logs for errors.
-- For audio features, connect the actual bass/interface and test real input; synthetic signals are additional tests, not a substitute.
+- For audio features, test both tuner mode and practice note-event mode with the actual bass/interface. Synthetic signals are additional tests, not a substitute for real hardware validation.
 - For responsive work, inspect at least the target Mac viewport and an iPad-sized viewport.
 
-For audio capture and pitch detection, record the test conditions: device, browser, sample rate where available, string/note, test duration, detection result, confidence, latency and observed failures. Explicitly test low E1 (approximately 41.20 Hz).
+For audio capture, pitch estimation, onset detection and note-event matching, record test conditions: device, interface, instrument, browser, OS, sample rate where available, string/note/sequence, test duration, detected events, confidence, timing error, calibration state and observed failures. Explicitly test low E1 (~41.20 Hz), representative fretted notes and repeated same-pitch attacks.
 
-If hardware is not available, mark the hardware smoke test BLOCKED or NOT RUN. Never represent it as passed.
+If hardware is not available, mark the hardware smoke test BLOCKED or NOT RUN. Synthetic fixtures may validate deterministic logic but never represent real-bass accuracy or latency as passed.
 
 ## 3. Superpowers verification before completion
 
@@ -73,7 +73,7 @@ Commit rules:
 - Use imperative, descriptive commit messages, e.g. `Add audio input device selector`.
 - Do not commit broken or knowingly unverified work as complete.
 - Do not amend, rewrite or force-push shared history unless explicitly authorised.
-- Do not commit secrets, API keys, credentials, personal recordings or copyrighted song material.
+- Do not commit secrets, API keys, credentials, personal recordings or imported commercial song audio/tab material. Personal-use imported content must remain local and be excluded from the public source repository by default.
 - Keep generated files and local environment files out of commits unless explicitly required.
 - Before committing, inspect `git status` and `git diff`.
 - After committing, confirm the commit exists on the intended branch and report its SHA.
@@ -124,7 +124,7 @@ Every agent must finish with:
 - Avoid unrelated refactoring and unnecessary dependencies.
 - Do not create placeholder behaviour and report it as functional.
 - Do not invent audio measurements or AI conclusions.
-- Keep core learning, tuner and exercise functionality independent of Open Notebook and external AI availability.
+- Keep core learning, tuner and exercise functionality independent of Open Notebook and external AI availability. Visual/theory exercises must remain usable without audio hardware; audio-required exercises must show a clear unavailable state and offer a visual alternative where possible.
 - If a requirement is ambiguous or conflicts with the master specification, stop and report the conflict rather than guessing.
 
 ## 8. Definition of done
