@@ -146,6 +146,7 @@ export interface AudioPerformanceCriteria {
   maximumMedianAbsoluteOnsetErrorMs?: number;
   minimumQualifyingAttempts?: number;
   minimumPitchConfidence?: number;
+  minimumAssessedTargetCoveragePercent?: number;
   maximumPitchDeviationCents?: number;
   timingCalibrationRequired?: boolean;
 }
@@ -168,6 +169,8 @@ export interface PerformanceEvent {
 
 export interface ExerciseAttemptMetrics {
   targetNoteCount: number;
+  assessedTargetNoteCount: number;
+  targetCoveragePercent: number | null;
   correctNotes: number;
   incorrectNotes: number;
   missedNotes: number;
