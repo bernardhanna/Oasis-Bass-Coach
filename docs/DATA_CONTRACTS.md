@@ -128,6 +128,8 @@ export interface ExerciseDefinition {
   countInBeats?: number;
   targetEvents?: TargetNoteEvent[];
   criteria?: Phase1ExerciseCriteria;
+  audioCriteria?: AudioPerformanceCriteria;
+  audioRequired?: boolean;
   feedbackHints?: string[];
 }
 ```
