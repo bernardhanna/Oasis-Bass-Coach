@@ -65,7 +65,7 @@ Failure action: show the specific string/input issue and tuner diagnostics. Do n
 
 Pass when:
 - Learner completes open-string pluck-and-stop practice for all four strings.
-- In an audio-required exercise, the engine detects the expected open-string and first-fretted-note pitches with confidence-qualified results. Across two qualifying attempts, aim for at least 80% note accuracy and 80% target coverage (provisional; validate with real hardware). This verifies pitch events only, not string/fret choice where pitch is ambiguous.
+- In an audio-required exercise, the engine detects the expected open-string and first-fretted-note pitches with confidence-qualified results. Across two qualifying attempts, require at least 80% note accuracy and 80% target coverage (provisional; validate with real hardware before enforcing). This verifies pitch events only, not string/fret choice where pitch is ambiguous.
 - Learner completes the first-fretted-note checklist at a comfortable pace.
 - Learner correctly answers at least 4 of 5 questions on string/fret placement and buzzing causes.
 - The knowledge check is repeated successfully once with shuffled questions.
