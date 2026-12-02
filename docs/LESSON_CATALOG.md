@@ -695,7 +695,7 @@ Mastery evidence:
 
 ### F02 — Learn a first short section
 
-**Objective:** Learn the first permitted short phrase without being overwhelmed.
+**Objective:** Learn the first locally imported or project-authored short phrase without being overwhelmed.
 
 Teach:
 - Read the project's simple string/fret and rhythm display.
@@ -729,7 +729,7 @@ Exercises:
 - Targeted revision links to the relevant skill modules.
 
 Mastery evidence:
-- Complete each permitted section's learning tasks and prerequisite checks.
+- Complete each imported or project-authored section's learning tasks and prerequisite checks.
 
 ### F04 — Transitions and larger blocks
 
@@ -752,7 +752,7 @@ Mastery evidence:
 
 ### F05 — Guided full-arrangement run-through
 
-**Objective:** Complete the entire permitted beginner arrangement in sequence.
+**Objective:** Complete the entire locally available beginner arrangement in sequence.
 
 Teach:
 - Prepare tuning, posture and practice tempo.
@@ -812,7 +812,7 @@ Before a lesson is marked ready:
 - [ ] Common beginner errors have corrective hints.
 - [ ] Mastery evidence is measurable or explicitly labelled self-reported.
 - [ ] No unsupported claim of audio or visual assessment is made.
-- [ ] Song material has documented provenance and permission.
+- [ ] Song import/source metadata is recorded and imported assets remain local.
 - [ ] Lesson has been reviewed by a competent bass educator/player before production release.
 
 ## 11. Phase 1 acceptance criteria
@@ -822,5 +822,5 @@ Before a lesson is marked ready:
 3. Self-assessment is visibly distinguished from app-measured results.
 4. No feature claims to detect fretting technique, muting, posture or bass-playing accuracy in Phase 1.
 5. Learner can practise open strings, fretting, coordination, string crossing, rhythm and fretboard knowledge with clear guidance.
-6. Learner can complete the guided Live Forever beginner arrangement pathway using permitted content.
+6. Learner can complete the guided Live Forever beginner arrangement pathway using locally available or project-authored content.
 7. Lesson content is data-driven and can be revised without changing exercise-rendering logic.
