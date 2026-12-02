@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Personal song imports and media — never commit these to the public repository
+/content/local/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
