@@ -140,7 +140,7 @@ If no knowledge provider is available, the application can use locally bundled a
 
 Song arrangement data is content, not application code. Keep the song schema generic for project-authored exercises and locally imported/user-provided arrangements. Do not build a licensing marketplace, rights database or commercial distribution workflow.
 
-Keep imported commercial audio/tab files outside the public source repository by default (for example in a local content directory excluded by .gitignore). Do not redistribute imported material. The Phase 1 player needs only an ordered sequence of sections and timed note events; no full Guitar Pro parser is required.
+Keep imported commercial audio/tab files in content/local/ outside the public source repository by default; add this directory to .gitignore. Do not redistribute imported material. The Phase 1 player needs only an ordered sequence of sections and timed note events; no full Guitar Pro parser is required.
 
 ## 10. Testing boundaries
 
