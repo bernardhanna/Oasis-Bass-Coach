@@ -91,13 +91,13 @@ The target matcher compares note events with an exercise timeline.
 
 - Match by MIDI pitch first. A pitch match does not prove the correct string/fret position.
 - Use confidence gates; low-confidence events become **uncertain**, not incorrect.
-- Match target and detected events in sequence/time order. Do not greedily assign one detected event to multiple targets.
+- Match target and detected events in sequence order, using the exercise timeline and configured event windows. Note-pitch matching may operate without timing calibration; calibration is required for reporting absolute onset-timing accuracy. Do not greedily assign one detected event to multiple targets.
 - A target with no qualifying event after its configured matching window may be classified **missed**.
 - A confident event with a different pitch in the target window may be **incorrect**.
 - Unmatched confident events may be classified **extra/unmatched**, with conservative wording.
 - Onset timing error is detected onset minus target onset. Only score it after validating capture and scheduling latency on the target browser/device.
 - Accuracy and timing are separate measures. Do not hide a weak dimension inside one opaque score.
-- Pitch tolerance, confidence, event matching window, miss window and timing tolerance are configurable per exercise and versioned. Initial values are provisional until tested with a real bass and interface.
+- Pitch tolerance, confidence, event matching window, miss window and timing tolerance are configurable per exercise and versioned. Initial values are provisional until tested with a real bass and interface. Initial progression target is 80% note accuracy with at least 80% target coverage across qualifying attempts; validate or adjust this after the real-bass pilot.
 - Never score low-confidence or uncalibrated measurements as definitive failures.
 
 ### Initial report fields
@@ -108,7 +108,8 @@ The target matcher compares note events with an exercise timeline.
 - Missed note count.
 - Uncertain event/target count.
 - Extra/unmatched event count where confidence supports it.
-- Note accuracy percentage with denominator definition shown. Define the denominator as confidently assessed target notes (correct + incorrect + missed); exclude uncertain targets and unmatched extras from the percentage and display their counts separately.
+- Note accuracy percentage = correct / (correct + incorrect + missed) × 100. Exclude uncertain targets and unmatched extras from this percentage and display their counts separately.
+- Target coverage percentage = (correct + incorrect + missed) / total target notes × 100. Show coverage beside accuracy so a high score based on very few assessed notes cannot mislead.
 - Median and/or mean absolute onset timing error only when calibrated.
 - Attempt duration and completion state.
 
