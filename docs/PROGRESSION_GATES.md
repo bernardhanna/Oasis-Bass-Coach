@@ -65,7 +65,7 @@ Failure action: show the specific string/input issue and tuner diagnostics. Do n
 
 Pass when:
 - Learner completes open-string pluck-and-stop practice for all four strings.
-- In an audio-required exercise, the engine detects the expected open-string and first-fretted-note pitches with confidence-qualified results. This verifies pitch events only, not string/fret choice where pitch is ambiguous.
+- In an audio-required exercise, the engine detects the expected open-string and first-fretted-note pitches with confidence-qualified results. Across two qualifying attempts, aim for at least 80% note accuracy and 80% target coverage (provisional; validate with real hardware). This verifies pitch events only, not string/fret choice where pitch is ambiguous.
 - Learner completes the first-fretted-note checklist at a comfortable pace.
 - Learner correctly answers at least 4 of 5 questions on string/fret placement and buzzing causes.
 - The knowledge check is repeated successfully once with shuffled questions.
@@ -79,7 +79,7 @@ Failure action: replay A04/A05 demonstrations and offer a smaller two-note task.
 
 Pass when:
 - Learner correctly orders index-middle alternation and passes at least 7 of 8 coordination/string-crossing questions in each of two rounds.
-- Learner completes an audio-assisted target-note sequence with pitch results recorded; calibrated onset timing may be shown separately when available.
+- Learner completes an audio-assisted target-note sequence with at least 80% note accuracy and 80% target coverage in each of two qualifying attempts (provisional; validate with real hardware). Calibrated onset timing may be shown separately when available.
 - Learner completes physical practice checklists for alternation, two-hand coordination and adjacent-string crossing. Audio results do not prove which fingers or strings were used.
 - Learner selects a comfortable tempo rather than being forced to meet a speed target.
 
@@ -160,7 +160,7 @@ Pass when:
 - Learner correctly orders events in two project-authored practice phrases.
 - Learner identifies the transition point between phrases.
 - Learner completes the guided phrase and transition sequence at a self-selected comfortable tempo.
-- Audio results report pitch matches and uncertain/missed events; onset timing is shown only when calibrated.
+- Across two qualifying attempts, audio results meet the provisional 80% note-accuracy and 80% target-coverage thresholds. Onset timing is shown only when calibrated and is not a blocking criterion until validated.
 - Learner completes the physical practice reflection.
 
 This gate assesses only the audio dimensions reported. It does not assess physical technique or exact fingering.
@@ -175,7 +175,7 @@ Pass when:
 - Learner completes each section's note-location and rhythm preparation tasks.
 - Learner completes all required section-joining steps.
 - Learner completes one guided full-arrangement run-through and reflection.
-- The audio engine records a full-run note-event report with correct, incorrect, missed and uncertain events. If timing calibration is available, show onset timing separately; otherwise label it unavailable.
+- The audio engine records a full-run note-event report with correct, incorrect, missed and uncertain events. The provisional completion target is at least 80% note accuracy and 80% target coverage across the full run. If timing calibration is available, show onset timing separately; otherwise label it unavailable.
 - A run with unavailable audio evidence may be recorded as guided completion, but must not be reported as an audio-verified run-through.
 
 Report **Guided arrangement completed** alongside separate measured pitch and calibrated onset-timing results where available. Do not report "song mastered" or "played perfectly" based solely on audio note matching. Phase 1 does not assess physical technique, exact fingering or note-duration quality.
