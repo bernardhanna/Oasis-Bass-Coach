@@ -49,7 +49,7 @@ Support distinct states:
 - **Hint:** a revealed location after the learner requests help.
 - **Selected:** a location the learner taps/clicks on the virtual fretboard.
 - **Reference:** a previously taught or comparison note.
-- **Detected:** reserved for a future phase where live note recognition exists; do not simulate this in Phase 1.
+- **Detected:** a pitch event recognised from the bass input during an audio-assisted exercise. Show confidence/uncertainty clearly; do not imply this identifies the physical string/fret when the same pitch exists in multiple positions.
 
 Target and hint markers must remain visually distinct. A hint must not be presented as evidence that the learner found the note independently.
 
