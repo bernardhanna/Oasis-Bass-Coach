@@ -16,7 +16,7 @@ Phase 1 can measure confidence-qualified pitch events during audio exercises and
 4. **Learner self-checked:** physical posture, plucking/fretting mechanics, coordination, muting and other technique reflections.
 5. **Guided completion:** learner has followed the complete visual/audio-guided practice sequence.
 
-The application may say a module pathway is complete when its defined app tasks and self-checks are complete. It must not translate that into "your bass technique is mastered" or "you played it correctly".
+The application may report that a target pitch was detected and matched when audio evidence supports that result. It must not translate note matching into a claim that the learner used the intended fingering, played with correct physical technique or achieved a fully correct performance.
 
 Learner-facing evidence labels:
 - **Verified knowledge:** the app checked the answer.
@@ -175,6 +175,8 @@ Pass when:
 - Learner completes each section's note-location and rhythm preparation tasks.
 - Learner completes all required section-joining steps.
 - Learner completes one guided full-arrangement run-through and reflection.
+- The audio engine records a full-run note-event report with correct, incorrect, missed and uncertain events. If timing calibration is available, show onset timing separately; otherwise label it unavailable.
+- A run with unavailable audio evidence may be recorded as guided completion, but must not be reported as an audio-verified run-through.
 
 Report **Guided arrangement completed** alongside separate measured pitch and calibrated onset-timing results where available. Do not report "song mastered" or "played perfectly" based solely on audio note matching. Phase 1 does not assess physical technique, exact fingering or note-duration quality.
 
