@@ -83,7 +83,7 @@ Pass when:
 - Learner completes physical practice checklists for alternation, two-hand coordination and adjacent-string crossing. Audio results do not prove which fingers or strings were used.
 - Learner selects a comfortable tempo rather than being forced to meet a speed target.
 
-Physical coordination is self-checked. No dexterity or bass timing score is produced.
+Physical coordination and finger alternation remain self-checked. Audio note pitches are measured; onset timing is shown only when calibrated. No dexterity score is produced.
 
 Failure action: isolate one movement at a time: one finger, one string, then alternation; or one adjacent-string change before a longer sequence.
 
