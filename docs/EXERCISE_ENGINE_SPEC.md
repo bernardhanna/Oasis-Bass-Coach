@@ -16,17 +16,19 @@ Phase 1 can measure:
 - Quiz answers and completion.
 - Exercise steps completed in the interface.
 - Metronome configuration and, where implemented, learner tap timestamps.
-- Tuner pitch estimates for the purpose of tuning only.
+- Tuner pitch estimates for tuning.
+- Confidence-qualified bass note events during audio-required exercises.
+- Target-pitch matches, missed/incorrect/uncertain notes and, after calibration, note-onset timing.
 
-Phase 1 cannot measure whether a learner physically:
-- Played the requested bass note.
+Phase 1 cannot reliably measure whether a learner:
+- Used the intended physical string/fret when the same pitch exists elsewhere.
 - Used the correct fretting or plucking finger.
 - Muted unused strings correctly.
 - Maintained good posture or hand position.
-- Played a bass phrase in time.
-- Produced a clean note without buzz.
+- Produced physically efficient or safe technique.
+- Held a note for its exact intended duration (duration grading is deferred).
 
-Do not treat tuner output as general exercise note recognition. Do not infer physical performance from a learner clicking "done".
+Do not treat continuous tuner pitch frames as exercise note events. Practice mode must use onset/event segmentation and confidence-aware matching. Do not infer physical technique from a learner clicking "done".
 
 ## 2. Exercise types in Phase 1
 
@@ -42,9 +44,10 @@ Each exercise declares a type and the evidence it can collect.
 | Rhythm recognition | Identify written/listened rhythm | Answer correctness |
 | Metronome tap task | Tap along with beat | Tap timestamps and derived tap deviation if implemented |
 | Visual sequence practice | Follow displayed note/string/fret sequence | Step progression, not physical playing |
-| Song-section practice | Practise a permitted phrase with visual/metronome support | Section/step completion and self-report |
+| Audio-assisted note sequence | Play one bass note at a time against target events | Pitch match, missed/incorrect/uncertain events and calibrated onset timing |
+| Song-section practice | Practise a local/user-provided phrase with visual, metronome and audio support | Section completion plus measured note/onset results where available |
 
-Do not add an audio-played-note scoring exercise to Phase 1. The tuner is an independent utility.
+Audio-assisted single-note and phrase exercises are included in Phase 1. They use the shared audio engine defined in [AUDIO_ENGINE_SPEC.md](./AUDIO_ENGINE_SPEC.md). The tuner remains an independent user mode, while sharing capture and pitch-estimation infrastructure.
 
 ## 3. Exercise definition
 
@@ -88,7 +91,7 @@ Feedback must be:
 - Actionable: explain what to change or review.
 - Calm and respectful; never humiliating or patronising.
 
-For a wrong fretboard selection, state the correct string/fret/note and explain the relationship. For a physical exercise without sensors, do not say "your technique is correct"; instead ask the learner to check a concrete criterion (for example relaxed thumb placement) and record it as self-reported.
+For a wrong fretboard selection, state the correct string/fret/note and explain the relationship. For an audio-assisted exercise, report only detected pitch and calibrated onset evidence. Do not claim exact string/fret fingering or physical technique. For physical technique without relevant sensors, ask the learner to check a concrete criterion and record it as self-reported.
 
 Feedback categories:
 - Correct answer / selection.
@@ -184,9 +187,10 @@ Reports must separate:
 - **Measured:** derived from app-observed interaction or tap timestamps.
 - **Knowledge:** quiz/recall correctness.
 - **Self-reported:** learner says they completed or felt confident.
-- **Not assessed:** physical playing quality not observable in Phase 1.
+- **Audio-measured:** confidence-qualified pitch events and calibrated onset timing.
+- **Not assessed:** physical playing quality, exact fingering/string choice where pitch is ambiguous, muting and note-duration quality not observable/reliably measurable in Phase 1.
 
-Do not produce an overall percentage called "bass accuracy" or "performance score" in Phase 1. Session summaries should say what was practised and what evidence was collected.
+Do not produce one opaque overall performance score. A clearly labelled note-accuracy percentage is allowed when based on confidence-qualified matched note events with its denominator explained. Timing is a separate metric and is unavailable until calibrated. Session summaries must state what was measured and what was not.
 
 ## 9. Data integrity and deterministic logic
 
@@ -205,12 +209,14 @@ Do not produce an overall percentage called "bass accuracy" or "performance scor
 3. A correct virtual selection can be recorded without implying the learner physically played it.
 4. A hint-assisted answer is distinguishable from unaided retrieval.
 5. A physical technique task records only completion/self-report.
-6. No physical playing accuracy or timing score is generated in Phase 1.
-7. A tap task reports tap timing only when actual timestamps exist.
-8. Gate status is deterministic and traceable to attempt records.
-9. A gate normally requires repeatable qualifying attempts.
-10. Failed gates recommend a targeted revision activity.
-11. Repeated attempts preserve history and do not penalise the learner.
-12. AI output cannot change exercise results, attempt evidence or mastery state.
-13. Missing or uncertain evidence never becomes a pass.
-14. Recommendations explain why they were selected.
+6. An audio note exercise can match detected pitch events to targets in controlled synthetic-signal tests and real-bass pilot tests.
+7. Low-confidence events are uncertain, not incorrect; missed notes are assigned only after a defined matching window.
+8. Timing results are unavailable until device/browser latency calibration passes.
+9. A tap task reports tap timing only when actual timestamps exist.
+10. Gate status is deterministic and traceable to attempt records.
+11. A gate normally requires repeatable qualifying attempts.
+12. Failed gates recommend a targeted revision activity.
+13. Repeated attempts preserve history and do not penalise the learner.
+14. AI output cannot change exercise results, attempt evidence or mastery state.
+15. Missing or uncertain evidence never becomes a pass.
+16. Recommendations explain why they were selected.
