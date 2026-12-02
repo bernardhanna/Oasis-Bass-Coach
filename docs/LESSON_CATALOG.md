@@ -680,7 +680,7 @@ The song should be represented as ordered sections with note events, string/fret
 **Objective:** Understand the arrangement's sections and how the bass supports the music.
 
 Teach:
-- Section labels used by the permitted arrangement.
+- Section labels used by the locally imported or project-authored arrangement.
 - Repetition and contrast between sections.
 - Bass role: support pulse and harmony, connect sections and work with the drums.
 - Explain the arrangement's simplifications honestly.
