@@ -11,7 +11,7 @@ The curriculum is an intensive, mastery-based learning pathway. It has no fixed 
 ## Product boundaries
 
 - **Oasis Bass Coach:** curriculum, lessons, exercises, progression, AI tutor and progress tracking.
-- **OpenOasis Bass (future practice engine):** reusable audio detection, fretboard, practice scoring and eventually advanced tab-following capabilities.
+- **OpenOasis Bass:** shared local audio, fretboard, note-event matching and reusable practice engine; advanced tab-following remains a future capability.
 
 Phase 1 includes a shared local audio engine for the built-in tuner and monophonic note recognition in guided exercises. It can compare detected pitches with targets and report calibrated onset timing. It does not assess physical technique, exact fingering, note duration or muting. PickHero-style scrolling tablature and automated transcription remain deferred.
 
