@@ -8,19 +8,23 @@
 
 ## 1. Three separate kinds of progress
 
-Phase 1 cannot hear bass performance during exercises. Keep these evidence tracks separate:
+Phase 1 can measure confidence-qualified pitch events during audio exercises and calibrated onset timing where supported. Keep these evidence tracks separate:
 
-1. **App-verified:** quiz answers, virtual fretboard selections, ordering tasks, tuner measurements and actual tap timestamps.
-2. **Learner self-checked:** physical posture, plucking, fretting, coordination, muting and bass phrase practice.
-3. **Guided completion:** learner has followed the complete visual practice sequence, including the song arrangement.
+1. **App-verified knowledge:** quiz answers, virtual fretboard selections and ordering tasks.
+2. **Tuner verified:** stable pitch measurements used for tuning.
+3. **Audio-measured practice:** detected note events matched to exercise targets; onset timing only when calibrated.
+4. **Learner self-checked:** physical posture, plucking/fretting mechanics, coordination, muting and other technique reflections.
+5. **Guided completion:** learner has followed the complete visual/audio-guided practice sequence.
 
 The application may say a module pathway is complete when its defined app tasks and self-checks are complete. It must not translate that into "your bass technique is mastered" or "you played it correctly".
 
 Learner-facing evidence labels:
 - **Verified knowledge:** the app checked the answer.
 - **Tuner verified:** stable pitch readings met tuner criteria.
+- **Audio-measured notes:** the engine detected and matched pitch events; it does not prove exact string/fret fingering or technique.
+- **Timing measured:** onset timing was assessed only after calibration passed.
 - **Self-checked practice:** learner completed a physical checklist; the app did not observe technique.
-- **Guided sequence completed:** learner completed the on-screen sequence; bass performance was not assessed.
+- **Guided sequence completed:** learner completed the guided sequence; only explicitly displayed audio metrics were assessed.
 
 ## 2. Attempt and retry policy
 
@@ -57,10 +61,11 @@ The tuner criterion must be validated with a real bass and interface, especially
 Failure action: show the specific string/input issue and tuner diagnostics. Do not advise turning a peg when signal confidence is poor.
 
 ### G-A3 — First-note physical foundations
-**Lessons:** A04–A05 | **Prerequisites:** G-A2 | **Evidence:** Learner self-check plus app knowledge check.
+**Lessons:** A04–A05 | **Prerequisites:** G-A2 | **Evidence:** Audio-measured pitch sequence plus learner self-check and app knowledge check.
 
 Pass when:
 - Learner completes open-string pluck-and-stop practice for all four strings.
+- In an audio-required exercise, the engine detects the expected open-string and first-fretted-note pitches with confidence-qualified results. This verifies pitch events only, not string/fret choice where pitch is ambiguous.
 - Learner completes the first-fretted-note checklist at a comfortable pace.
 - Learner correctly answers at least 4 of 5 questions on string/fret placement and buzzing causes.
 - The knowledge check is repeated successfully once with shuffled questions.
@@ -70,11 +75,12 @@ Physical tasks are recorded as self-checked, not verified.
 Failure action: replay A04/A05 demonstrations and offer a smaller two-note task. If the learner reports pain, numbness or persistent strain, stop the exercise; do not encourage repetition through pain.
 
 ### G-B1 — Plucking and fretting coordination
-**Lessons:** B01–B04 | **Prerequisites:** G-A3 | **Evidence:** Sequence/knowledge checks and learner self-checks.
+**Lessons:** B01–B04 | **Prerequisites:** G-A3 | **Evidence:** Audio-measured note sequence, knowledge checks and learner self-checks.
 
 Pass when:
 - Learner correctly orders index-middle alternation and passes at least 7 of 8 coordination/string-crossing questions in each of two rounds.
-- Learner completes physical practice checklists for alternation, two-hand coordination and adjacent-string crossing.
+- Learner completes an audio-assisted target-note sequence with pitch results recorded; calibrated onset timing may be shown separately when available.
+- Learner completes physical practice checklists for alternation, two-hand coordination and adjacent-string crossing. Audio results do not prove which fingers or strings were used.
 - Learner selects a comfortable tempo rather than being forced to meet a speed target.
 
 Physical coordination is self-checked. No dexterity or bass timing score is produced.
@@ -148,15 +154,16 @@ Pass when:
 Failure action: return to one root note, then locate its fifth using the taught interval and fretboard relationship.
 
 ### G-E1 — Short phrases and transitions
-**Lessons:** E01–E04 | **Prerequisites:** G-B1, G-C2, G-D1 | **Evidence:** Phrase ordering, note-location and guided sequence completion, plus learner self-check.
+**Lessons:** E01–E04 | **Prerequisites:** G-B1, G-C2, G-D1 | **Evidence:** Phrase ordering, audio-measured note events, calibrated onset timing where available, and learner self-check.
 
 Pass when:
 - Learner correctly orders events in two project-authored practice phrases.
 - Learner identifies the transition point between phrases.
 - Learner completes the guided phrase and transition sequence at a self-selected comfortable tempo.
+- Audio results report pitch matches and uncertain/missed events; onset timing is shown only when calibrated.
 - Learner completes the physical practice reflection.
 
-This is not a bass performance accuracy gate. Do not require a fixed BPM or claim the phrase was played correctly.
+This gate assesses only the audio dimensions reported. It does not assess physical technique or exact fingering.
 
 Failure action: return to the shorter phrase, practise the transition alone, and rejoin only when ready.
 
@@ -169,7 +176,7 @@ Pass when:
 - Learner completes all required section-joining steps.
 - Learner completes one guided full-arrangement run-through and reflection.
 
-Report only **Guided arrangement completed**. Do not report "song mastered", "played perfectly" or "note-perfect". Phase 1 has not assessed physical bass performance.
+Report **Guided arrangement completed** alongside separate measured pitch and calibrated onset-timing results where available. Do not report "song mastered" or "played perfectly" based solely on audio note matching. Phase 1 does not assess physical technique, exact fingering or note-duration quality.
 
 ## 4. Unlocking and flexibility
 
@@ -195,7 +202,7 @@ Do not store physical technique self-checks as measured mastered skills. Present
 ## 6. Release blockers
 
 1. Apply and audit lesson content against the [Bass Teaching Quality Standard](./BASS_TEACHING_QUALITY_STANDARD.md). Document unresolved technical uncertainty and use conservative wording rather than guessing. External bass-player feedback is welcome when available, but is not a release blocker.
-2. Real bass/interface tuner validation, including low E1 and noisy-room cases.
-3. Tap timing calibration and threshold pilot on Mac and iPad; otherwise disable tap-based blocking.
-4. Confirm provenance and permission for the exact beginner arrangement before adding song notes.
+2. Real bass/interface validation for tuner and practice note recognition, including low E1 and representative fretted notes.
+3. Validate onset timing and latency on Mac and iPad. Disable timing-based blocking/claims on any uncalibrated platform.
+4. Keep imported personal song arrangements/media local and out of the public source repository; no licensing subsystem is required.
 5. Verify lesson and exercise IDs map to gate definitions.
