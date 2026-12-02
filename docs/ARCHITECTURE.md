@@ -29,7 +29,8 @@ Adapt this layout to the actual project after Slice 00; do not create empty pack
 ├── content/
 │   ├── lessons/
 │   ├── exercises/
-│   └── songs/                     # Project-authored metadata; local imports stay gitignored
+│   ├── songs/                     # Project-authored metadata
+│   └── local/                     # User imports/media; gitignored
 ├── docs/
 └── AGENT_RULES.md
 ```
