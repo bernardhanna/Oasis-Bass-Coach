@@ -1,7 +1,7 @@
 # Oasis Bass Coach — Phase 1 Master Specification
 
 **Version:** 1.0.0  
-**Status:** Proposed implementation baseline  
+**Status:** Approved implementation baseline — ready for Slice 00 handoff  
 **Product:** Oasis Bass Coach  
 **Practice engine:** OpenOasis Bass (internal module name; reusable engine)  
 **Target learner:** Complete beginner  
@@ -27,7 +27,7 @@ A learner can:
 5. Play simple note sequences with audio feedback and practise rhythms with visual and metronome guidance.
 6. Complete foundational exercises with feedback based only on evidence the app actually measures.
 7. Learn a complete beginner-adapted Live Forever bass arrangement from locally available or user-provided content.
-8. Follow a guided full-arrangement practice sequence at a suitable learner-selected tempo.
+8. Play through the complete arrangement at a learner-selected tempo, receiving confidence-aware pitch feedback and calibrated onset-timing feedback where available.
 9. Review an evidence-based learning report that separates verified knowledge, tuner results, audio-measured pitch/timing, self-checked technique and guided completion.
 
 Phase 1 includes real-time monophonic note recognition for guided exercises and song phrases. It can report pitch matches, missed/incorrect/uncertain notes and onset timing where calibration is valid. It must not claim to verify physical technique, exact string/fret fingering, muting quality or note-duration accuracy.
