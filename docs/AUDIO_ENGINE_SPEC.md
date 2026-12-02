@@ -108,7 +108,7 @@ The target matcher compares note events with an exercise timeline.
 - Missed note count.
 - Uncertain event/target count.
 - Extra/unmatched event count where confidence supports it.
-- Note accuracy percentage with denominator definition shown.
+- Note accuracy percentage with denominator definition shown. Define the denominator as confidently assessed target notes (correct + incorrect + missed); exclude uncertain targets and unmatched extras from the percentage and display their counts separately.
 - Median and/or mean absolute onset timing error only when calibrated.
 - Attempt duration and completion state.
 
