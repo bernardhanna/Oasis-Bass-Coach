@@ -49,7 +49,7 @@ Keep each teaching segment short. Introduce one new core idea at a time. Avoid u
 - Highlight a string/fret target after an attempt or when help is requested.
 - Show note names and octave.
 - Explain the relationship between adjacent frets (semitones).
-- Do not imply that the application can verify the learner physically fretted the indicated position until Phase 2 audio recognition exists.
+- When practice audio is active, show the detected pitch and whether it matches the target. Do not imply that pitch detection proves the learner used the displayed physical string/fret when the same pitch exists elsewhere.
 
 ### Rhythm activities
 - Count-in and visible beat indicator.
@@ -69,7 +69,7 @@ Keep each teaching segment short. Introduce one new core idea at a time. Avoid u
 - State exactly what to play, how to position hands and how many repetitions to attempt.
 - Provide a target tempo and a slower option.
 - Offer a self-check checklist for technique that cannot be measured by the app.
-- In Phase 1, use visual targets and metronome guidance; do not claim to hear or grade the bass performance.
+- In Phase 1, combine visual targets and metronome guidance with audio note recognition where the learner has connected a supported input. Report pitch matches and calibrated onset timing only; keep physical technique self-checked.
 
 ## 4. Learner journey and practice planning
 
@@ -160,9 +160,9 @@ The Live Forever module should use a staged approach:
 8. Complete a full guided run-through.
 9. Review completion and identify sections to revisit.
 
-The app must clearly label the arrangement as beginner-adapted. Song content must be project-authored, user-supplied or appropriately licensed. Do not reproduce unauthorised commercial tablature or recordings.
+The app must clearly label the arrangement as beginner-adapted. This is a personal-use project: support local user-provided/imported song material and project-authored content without building a licensing or marketplace subsystem. Keep imported commercial audio/tab files out of the public source repository and do not redistribute them.
 
-Phase 1 completion means the learner has completed the guided full-arrangement practice journey. It must not claim verified note-perfect performance because audio-based performance assessment is deferred.
+Phase 1 completion includes an audio-assisted full-arrangement run where supported, with separate pitch and calibrated onset-timing results. It must not claim verified physical technique, exact fingering or note-duration quality.
 
 ## 8. Accessibility and usability
 
