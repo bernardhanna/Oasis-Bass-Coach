@@ -301,7 +301,7 @@ Create an "Oasis Bass Academy" notebook containing curated, source-attributed le
 - Introductory music theory for bass.
 - Practice and learning methods.
 - Project-authored lesson material.
-- Permitted song-learning resources.
+- User-provided and project-authored song-learning material.
 
 Before integration, verify the current Open Notebook API, authentication, deployment and licence. Implement a small adapter behind an interface. The application must remain fully usable for core learning if Open Notebook is unavailable.
 
@@ -375,7 +375,7 @@ Phase 1 is complete when:
 Validated note-duration scoring, more advanced articulation and unwanted-noise analysis where technically reliable, PickHero-inspired scrolling tablature, playhead tracking, wait mode, tempo reduction, looping and richer import workflows.
 
 ### Phase 3 — Song intelligence
-Permitted audio import, source separation research, candidate transcription, manual verification workflows and a growing Oasis song library.
+Local user-provided audio import, source separation research, candidate transcription, manual verification workflows and a growing personal song library.
 
 ### Phase 4 — Extended tutor and platforms
 Voice tutor, richer knowledge workflows, advanced iPad experience and optional native integrations.
