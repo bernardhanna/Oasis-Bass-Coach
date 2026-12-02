@@ -31,14 +31,13 @@ Phase 1 can objectively verify:
 - Metronome/tap tasks to the extent the app measures the taps.
 - Tuner frequency and tuning indication.
 
-Phase 1 cannot objectively verify:
-- Whether the learner's finger placement is physically correct.
-- Whether the bass note is clean or buzzing during an exercise.
-- Muting quality, plucking technique, posture or hand tension.
-- Whether the learner played a target note or phrase correctly.
-- Bass-playing timing accuracy.
+Phase 1 can objectively assess confidence-qualified note pitches and, after calibration, note-onset timing during audio-required exercises. It cannot reliably verify:
+- Which physical string/fret was used where the same pitch is available at multiple positions.
+- Whether finger placement, plucking mechanics, posture or hand tension are physically correct.
+- Muting quality or the cause of unwanted string noise.
+- Exact note duration.
 
-For these items, provide a structured self-check and label the result as learner-reported. Do not convert a checkbox into an observed skill score.
+Use audio-measured labels only for detected pitch/onset evidence. Provide structured self-checks for physical technique and label them learner-reported. Do not convert a checkbox into an observed skill score.
 
 ### 1.3 Lesson pattern
 
@@ -200,7 +199,7 @@ Common mistakes:
 
 Mastery evidence:
 - Learner correctly identifies fret/string targets in the app and completes the physical self-check.
-- No audio-based clean-note grade is permitted in Phase 1.
+- Audio-assisted exercise checks whether the expected pitch event was detected; it cannot confirm the exact physical fret/string or hand technique.
 
 ## 3. Module B — Plucking and fretting coordination
 
@@ -672,7 +671,7 @@ Mastery evidence:
 ## 7. Module F — Live Forever learning pathway
 
 **Prerequisites:** A01–A05 and the relevant B/C/D skills for each song phrase.  
-**Content requirement:** Only a project-authored, user-supplied or appropriately licensed beginner arrangement may be included. The lesson framework must not contain copied commercial tablature or lyrics.
+**Content requirement:** This is a personal-use project; support locally imported/user-provided and project-authored beginner arrangements. Do not build a commercial licensing subsystem. Keep imported commercial tab/audio files local and out of the public source repository; do not redistribute them.
 
 The song should be represented as ordered sections with note events, string/fret targets, rhythm, tempo guidance, learning notes and prerequisite skill IDs. Do not invent the actual bass line in lesson copy. The arrangement content must be separately reviewed for provenance and permission.
 
@@ -769,7 +768,8 @@ Exercises:
 
 Mastery evidence:
 - App records completion of the full guided sequence and learner reflection.
-- Report wording must be “guided arrangement completed”, not “played perfectly”, “note-perfect” or “verified performance”. Phase 1 has no general bass audio recognition.
+- Audio report records confidence-qualified pitch matches and calibrated onset timing where available.
+- Report physical technique as self-checked; do not claim exact fingering, note-duration quality or perfect performance.
 
 ## 8. Core interactive exercise types
 
